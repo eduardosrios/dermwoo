@@ -1,0 +1,14 @@
+# Local agent instructions and private working material
+AGENTS.md
+IGNORE.md
+MAIN DESIGN DETAILS.md
+dev-instructions/
+tmp/
+references/
+referencias/
+texts/
+*.txt
+*.zip
+0temp.md
+FILTRO IMAGENS VERTICAIS.MD
+top.php
