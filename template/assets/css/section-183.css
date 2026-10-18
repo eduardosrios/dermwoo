@@ -1,0 +1,29 @@
+.new-arrivals-ticker-183 { height:4.45rem; overflow:hidden; background:#fbfcfa; color:#263136; }
+.new-arrivals-ticker-183__track { display:flex; width:max-content; align-items:center; height:100%; white-space:nowrap; font-size:1rem; font-weight:600; letter-spacing:.025em; }
+.new-arrivals-ticker-183__track span { display:inline-flex; align-items:center; }
+.new-arrivals-ticker-183__track i { margin:0 .42rem; font-size:1rem; }
+
+.new-arrivals-ticker-183.new-arrivals-ticker-183 {
+  height: 72px;
+  background: #f8f4f1;
+  color: #141414 !important;
+}
+.new-arrivals-ticker-183.new-arrivals-ticker-183 .new-arrivals-ticker-183__track i {
+  margin: 0 4px;
+  font-size: 12px;
+}
+.new-arrivals-ticker-183.new-arrivals-ticker-183 .new-arrivals-ticker-183__track {
+  font-weight: 500;
+}
+.new-arrivals-ticker-183.new-arrivals-ticker-183 .new-arrivals-ticker-183__track .fa-sun::before {
+  content: "\f0a3";
+}
+@media (min-width:1100px) {
+  .new-arrivals-ticker-183.new-arrivals-ticker-183 .new-arrivals-ticker-183__track {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0;
+    transform: translateX(-4px);
+  }
+}

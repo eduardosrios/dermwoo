@@ -1,1 +1,48 @@
-.serum-story-section{max-width:94rem;margin:auto;background:#fff;color:#1b1b1a;font-family:Arial,Helvetica,sans-serif}.serum-story-section__catalog{padding:4rem 3rem}.serum-story-section__catalog header{display:flex;justify-content:space-between;min-height:16rem}.serum-story-section h2{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.5rem,6vw,6rem);font-weight:400;letter-spacing:-.08em}.serum-story-section__catalog header p{max-width:18rem;line-height:1.4}.serum-story-section__catalog header a{display:block;margin-top:8rem;color:#111}.serum-story-section__products{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}.serum-story-section__products article{position:relative}.serum-story-section__products img{display:block;width:100%;height:22rem;background:#f1f1ef;object-fit:cover}.serum-story-section__products button{position:absolute;right:.9rem;top:19.4rem;width:2.7rem;height:2.7rem;border:0;border-radius:50%;background:#fff}.serum-story-section__products p{display:flex;justify-content:space-between;gap:.75rem;margin:.8rem 0;font-size:.95rem}.serum-story-section__products b{white-space:nowrap}.serum-story-section__about{padding:5rem 3rem 0;background:#faf7f0}.serum-story-section__about>div{display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;align-items:start;margin-bottom:3rem}.serum-story-section__about h2{font-size:clamp(2.7rem,4vw,4.7rem)}.serum-story-section__about p{margin:0 0 1rem;color:#626260;line-height:1.5}.serum-story-section__about>img{display:block;width:100%;height:32rem;object-fit:cover}@media(max-width:700px){.serum-story-section__catalog,.serum-story-section__about{padding:3rem 1rem}.serum-story-section__catalog header{display:block;min-height:0}.serum-story-section__catalog header a{margin:2rem 0}.serum-story-section__products{grid-template-columns:1fr 1fr}.serum-story-section__products img{height:14rem}.serum-story-section__products button{top:11.4rem}.serum-story-section__about>div{grid-template-columns:1fr}.serum-story-section__about>img{height:22rem}}
+.serum-story-section{max-width:94rem;margin:auto;background:#fff;color:#263136;font-family:Arial,Helvetica,sans-serif}.serum-story-section__catalog{padding:4rem 3rem}.serum-story-section__catalog header{display:flex;justify-content:space-between;min-height:16rem}.serum-story-section h2{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.5rem,6vw,6rem);font-weight:400;letter-spacing:-.08em}.serum-story-section__catalog header p{max-width:18rem;line-height:1.4}.serum-story-section__catalog header a{display:block;margin-top:8rem;color:#263136}.serum-story-section__products{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem}.serum-story-section__products article{position:relative}.serum-story-section__products img{display:block;width:100%;height:22rem;background:#fbfcfa;object-fit:cover}.serum-story-section__products button{position:absolute;right:.9rem;top:19.4rem;width:2.7rem;height:2.7rem;border:0;border-radius:50%;background:#fff}.serum-story-section__products p{display:flex;justify-content:space-between;gap:.75rem;margin:.8rem 0;font-size:1rem}.serum-story-section__products b{white-space:nowrap}.serum-story-section__about{padding:5rem 3rem 0;background:#fbfcfa}.serum-story-section__about>div{display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;align-items:start;margin-bottom:3rem}.serum-story-section__about h2{font-size:clamp(2.7rem,4vw,4.7rem)}.serum-story-section__about p{margin:0 0 1rem;color:#275c70;line-height:1.5}.serum-story-section__about>img{display:block;width:100%;height:32rem;object-fit:cover}@media(max-width:700px){.serum-story-section__catalog,.serum-story-section__about{padding:3rem 1rem}.serum-story-section__catalog header{display:block;min-height:0}.serum-story-section__catalog header a{margin:2rem 0}.serum-story-section__products{grid-template-columns:1fr 1fr}.serum-story-section__products img{height:14rem}.serum-story-section__products button{top:11.4rem}.serum-story-section__about>div{grid-template-columns:1fr}.serum-story-section__about>img{height:22rem}}
+/* Section 69: staggered serum catalog and two-column story. */
+.serum-story-section{max-width:1400px;color:#171717}
+.serum-story-section__catalog{padding:0 48px 95px}
+.serum-story-section__catalog header{min-height:331px}
+.serum-story-section.serum-story-section h2{font-family:Georgia,'Times New Roman',serif!important;letter-spacing:-.055em}
+.serum-story-section.serum-story-section .serum-story-section__catalog h2{font-size:64px}
+.serum-story-section__catalog header p{max-width:320px;margin:14px 0 0;color:#444;font-size:14px;line-height:1.35}
+.serum-story-section__catalog header a{margin-top:136px;color:#111;font-size:13px;text-decoration:underline}
+.serum-story-section__products{position:relative;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.serum-story-section__products article:first-child{position:absolute;top:-331px;left:calc(50% + 6px);width:calc((100% - 36px)/4)}
+.serum-story-section__products article:nth-child(2){grid-column:1}
+.serum-story-section__products article:nth-child(3){grid-column:2}
+.serum-story-section__products article:nth-child(4){grid-column:4}
+.serum-story-section__products img{height:350px;background:#e1e1e1}
+.serum-story-section__products article:first-child img{height:300px}
+.serum-story-section__products button{top:312px;right:14px;width:40px;height:40px}
+.serum-story-section__products article:first-child button{top:248px}
+.serum-story-section__products p{margin:14px 0 0;color:#333;font-size:15px;line-height:1.3}
+.serum-story-section__products b{font-weight:400}
+.serum-story-section__about{padding:90px 48px 0;background:#faf8f2}
+.serum-story-section__about>div{grid-template-columns:minmax(0,1fr) 425px;grid-template-rows:auto auto;column-gap:48px;row-gap:8px;min-height:112px;margin-bottom:40px}
+.serum-story-section__about h2{grid-column:1;grid-row:1/3;font-size:36px!important;line-height:1.15}
+.serum-story-section__about p{grid-column:2;margin:0;color:#555;font-size:12px;line-height:1.4}
+.serum-story-section__about p:nth-of-type(1){grid-row:1}
+.serum-story-section__about p:nth-of-type(2){grid-row:2}
+.serum-story-section.serum-story-section .serum-story-section__about p{font-size:12px!important;line-height:1.4!important}
+.serum-story-section__about>img{height:570px;object-position:center 25%}
+@media(max-width:700px){
+.serum-story-section__catalog{padding:32px 18px 48px}
+.serum-story-section__catalog header{min-height:0;padding-bottom:32px}
+.serum-story-section.serum-story-section .serum-story-section__catalog h2{font-size:48px}
+.serum-story-section__catalog header a{margin:30px 0 0}
+.serum-story-section__products{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
+.serum-story-section__products article:first-child{position:relative;top:auto;left:auto;width:auto;grid-column:1}
+.serum-story-section__products article:nth-child(2){grid-column:2}
+.serum-story-section__products article:nth-child(3){grid-column:1}
+.serum-story-section__products article:nth-child(4){grid-column:2}
+.serum-story-section__products img,.serum-story-section__products article:first-child img{height:190px}
+.serum-story-section__products button,.serum-story-section__products article:first-child button{top:151px;right:8px;width:32px;height:32px}
+.serum-story-section__products p{font-size:12px}
+.serum-story-section__about{padding:48px 18px 0}
+.serum-story-section__about>div{grid-template-columns:1fr;grid-template-rows:auto;gap:16px;margin-bottom:32px}
+.serum-story-section__about h2,.serum-story-section__about p,.serum-story-section__about p:nth-of-type(1),.serum-story-section__about p:nth-of-type(2){grid-column:1;grid-row:auto}
+.serum-story-section__about h2{font-size:31px!important}
+.serum-story-section__about>img{height:320px}
+.serum-story-section>.reference-controls{position:static;transform:none;width:max-content;margin:18px 18px 20px auto}
+}

@@ -1,0 +1,35 @@
+.cosmetics-shelf-section{background:#fbfcfa;color:#263136;padding:2.35rem 1.25rem 1.15rem}.cosmetics-shelf-section h2{margin:0 0 1.8rem;font-family:Georgia,'Times New Roman',serif;font-size:1.65rem;font-weight:400;letter-spacing:-.055em}.cosmetics-shelf-section__products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem}.cosmetics-shelf-section__products article{text-align:center}.cosmetics-shelf-section__products img{display:block;width:100%;height:11.2rem;object-fit:cover;filter:saturate(.55) brightness(1.2)}.cosmetics-shelf-section__products h3{margin:.72rem 0 .16rem;font-family:Georgia,'Times New Roman',serif;font-size:1rem;font-weight:400}.cosmetics-shelf-section__products p{margin:0 0 .7rem;font-family:Arial,sans-serif;font-size:1rem}.cosmetics-shelf-section__products a{display:block;border-top:1px solid #e8a6ad;border-bottom:1px solid #e8a6ad;padding:.46rem 0;color:#263136;font-family:Arial,sans-serif;font-size:1rem;text-decoration:none}.cosmetics-shelf-section__rule{height:1px;margin:1.25rem 0 0;background:#263136}@media(max-width:700px){.cosmetics-shelf-section{padding:1.75rem .8rem 1rem}.cosmetics-shelf-section h2{margin-bottom:1.15rem}.cosmetics-shelf-section__products{gap:.38rem}.cosmetics-shelf-section__products img{height:7.15rem}.cosmetics-shelf-section__products h3{font-size:1rem}.cosmetics-shelf-section__products p{font-size:1rem}.cosmetics-shelf-section__products a{font-size:1rem}}
+/* Section 81: quiet editorial cosmetics shelf. */
+.cosmetics-shelf-section{box-sizing:border-box;max-width:1400px;margin:auto;padding:42px 47px 35px;background:#faf7f2;color:#201d1b}
+.cosmetics-shelf-section.cosmetics-shelf-section h2{margin:0 0 50px;font-family:Georgia,'Times New Roman',serif!important;font-size:40px;font-weight:400;letter-spacing:-.045em}
+.cosmetics-shelf-section__products{gap:22px}
+.cosmetics-shelf-section__products img{height:420px;background:#fff;filter:none;object-fit:cover}
+.cosmetics-shelf-section__products article:nth-child(2) img{object-position:30% center}
+.cosmetics-shelf-section__products article:nth-child(3) img{object-position:55% center}
+.cosmetics-shelf-section__products article:nth-child(4) img{object-position:75% center}
+@media(min-width:701px){
+.cosmetics-shelf-section__products article:nth-child(2) img,.cosmetics-shelf-section__products article:nth-child(3) img,.cosmetics-shelf-section__products article:nth-child(4) img{object-fit:none}
+.cosmetics-shelf-section__products article:nth-child(2) img{object-position:42% 8%}
+.cosmetics-shelf-section__products article:nth-child(3) img{object-position:58% 10%}
+.cosmetics-shelf-section__products article:nth-child(4) img{object-position:70% 12%}
+}
+.cosmetics-shelf-section.cosmetics-shelf-section .cosmetics-shelf-section__products h3{margin:18px 0 3px;font-family:Georgia,'Times New Roman',serif!important;font-size:20px;font-weight:400}
+.cosmetics-shelf-section__products p{margin:0 0 18px;font-size:16px}
+.cosmetics-shelf-section__products a{padding:17px 0;border-color:#756f6b;color:#2f2b29;font-size:15px}
+.cosmetics-shelf-section__rule{margin:50px 0 0;background:#756f6b}
+@media(min-width:701px){
+.cosmetics-shelf-section.cosmetics-shelf-section h2{margin-bottom:60px}
+.cosmetics-shelf-section__products p{margin-bottom:30px}
+}
+@media(max-width:700px){
+.cosmetics-shelf-section{padding:36px 18px 42px}
+.cosmetics-shelf-section.cosmetics-shelf-section h2{margin-bottom:28px;font-size:34px}
+.cosmetics-shelf-section__products{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}
+.cosmetics-shelf-section__products img{height:215px}
+.cosmetics-shelf-section.cosmetics-shelf-section .cosmetics-shelf-section__products h3{font-size:17px}
+.cosmetics-shelf-section__products p{font-size:14px}
+.cosmetics-shelf-section__products a{font-size:13px;padding:12px 0}
+.cosmetics-shelf-section__rule{margin-top:35px}
+.cosmetics-shelf-section>.reference-controls{position:static;grid-template-columns:repeat(4,48px);gap:6px;transform:none;width:max-content;margin:22px 0 0 auto}
+.cosmetics-shelf-section>.reference-controls a,.cosmetics-shelf-section>.reference-controls button{width:48px;height:48px;padding:0}
+}

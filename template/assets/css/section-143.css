@@ -1,0 +1,134 @@
+.specializations-section{width:100%;max-width:none;margin:0;padding:1.15rem 1.25rem;background:#fbfcfa;color:#263136}.specializations-section header{display:flex;justify-content:space-between;gap:3rem;align-items:end;margin-bottom:2.7rem}.specializations-section header p{margin:0 0 .45rem;font:500 1rem/1 Arial,sans-serif}.specializations-section header p:before{content:'';display:inline-block;width:1.45rem;height:2px;margin-right:.35rem;vertical-align:middle;background:#263136}.specializations-section header h2{margin:0;font:700 1.85rem/1 Arial,sans-serif}.specializations-section header h2 strong{color:#275c70}.specializations-section header>span{max-width:23rem;color:#275c70;font:400 1rem/1.35 Arial,sans-serif}.specializations-list{display:grid;gap:.8rem}.specializations-list article{overflow:hidden;border:1px solid transparent;border-radius:.75rem;background:#fbfcfa}.specializations-list article.is-open{border-color:#275c70;background:#fbfcfa}.specializations-list button{width:100%;min-height:4.35rem;display:grid;grid-template-columns:6.4rem 1fr auto;gap:1.2rem;align-items:center;padding:.8rem 1.6rem;border:0;background:transparent;color:#263136;text-align:left;cursor:pointer}.specializations-list button b{font:700 1.45rem/1 Arial,sans-serif}.specializations-list button h3{margin:0;font:700 1.05rem/1 Arial,sans-serif}.specializations-list button i{width:2.1rem;height:2.1rem;display:grid;place-items:center;border-radius:50%;background:#263136;color:#fff;font-size:1rem}.specializations-list .is-open button i{background:#fff;color:#263136}.specialization-detail{display:block;padding:0 1.6rem 0 8.65rem}.specialization-detail>div{max-width:33rem}.specialization-detail p{display:flex;flex-wrap:wrap;gap:.45rem;margin:0}.specialization-detail p span{padding:.4rem .75rem;border:1px solid #275c70;border-radius:1rem;color:#275c70;font:400 1rem/1 Arial,sans-serif}.specialization-detail strong{display:block;max-width:25rem;margin:3.1rem 0 1.3rem;font:600 1rem/1.45 Arial,sans-serif}.specialization-detail img{display:block;width:20rem;height:11.2rem;object-fit:cover;object-position:center 25%;border-radius:1.5rem 1.5rem 0 0;filter:saturate(.75)}@media(max-width:650px){.specializations-section{padding:2.6rem 1rem}.specializations-section header{display:block;margin-bottom:2rem}.specializations-section header>span{display:block;margin-top:1.1rem}.specializations-list button{grid-template-columns:3.6rem 1fr auto;padding:.7rem 1rem}.specializations-list button h3{font-size:1rem}.specialization-detail{padding:0 1rem 0 4.6rem}.specialization-detail img{width:100%;height:10rem}}
+
+.specializations-section.specializations-section {
+  padding-bottom: 26px;
+  background: #f8f9fb;
+  color: #080808 !important;
+}
+.specializations-section.specializations-section header {
+  align-items: flex-start;
+  margin-bottom: 43px;
+}
+.specializations-section.specializations-section header p,
+.specializations-section.specializations-section header h2 {
+  color: #080808 !important;
+}
+.specializations-section.specializations-section header h2 {
+  font-size: 30px !important;
+  font-weight: 700 !important;
+}
+.specializations-section.specializations-section header h2 strong {
+  color: #5849de !important;
+}
+.specializations-section.specializations-section header > span {
+  color: #7b7b7b !important;
+  font-size: 13px !important;
+  font-weight: 600;
+  letter-spacing: .02em;
+}
+.specializations-section.specializations-section .specializations-list article {
+  background: #f2f3f4;
+}
+.specializations-section.specializations-section .specializations-list article.is-open {
+  border-color: #d4d4d4;
+}
+.specializations-section.specializations-section .specializations-list button {
+  grid-template-columns: 96px 1fr auto;
+  color: #080808 !important;
+}
+.specializations-section.specializations-section .specializations-list button h3 {
+  color: #080808 !important;
+  font-size: 20px !important;
+}
+.specializations-section.specializations-section .specializations-list button b {
+  color: #080808 !important;
+  font-size: 28px !important;
+}
+.specializations-section.specializations-section .specializations-list button i {
+  --fa: "\f062";
+  background: #000;
+  color: #fff !important;
+  transform: rotate(45deg);
+}
+.specializations-section.specializations-section .specializations-list .is-open button i {
+  background: #fff;
+  color: #000 !important;
+}
+.specializations-section.specializations-section .specialization-detail p span {
+  border-color: #424242;
+  color: #5b5b5b !important;
+  font-size: 12px !important;
+}
+.specializations-section.specializations-section .specialization-detail p {
+  max-width: 350px;
+}
+.specializations-section.specializations-section .specialization-detail strong {
+  margin: 16px 0 10px;
+  color: #111 !important;
+  font-size: 13px !important;
+  line-height: 1.25;
+}
+.specializations-section.specializations-section .specialization-detail img {
+  width: 360px;
+  height: 180px;
+  object-position: center 55%;
+  filter: none;
+}
+@media (max-width: 650px) {
+  .specializations-section.specializations-section { padding-bottom: 160px; }
+  .specializations-section.specializations-section header { display: block; }
+  .specializations-section.specializations-section .specializations-list button {
+    grid-template-columns: 56px 1fr auto;
+  }
+  .specializations-section.specializations-section .specialization-detail img { width: 100%; }
+  .specializations-section.specializations-section > .reference-controls {
+    top: auto;
+    right: 14px;
+    bottom: 12px;
+    grid-template-columns: repeat(3, 40px);
+    transform: none;
+  }
+  .specializations-section.specializations-section > .reference-controls a,
+  .specializations-section.specializations-section > .reference-controls button {
+    width: 40px;
+    height: 40px;
+  }
+}
+@media (min-width: 1100px) {
+  .specializations-section.specializations-section {
+    max-width: 847px;
+    margin: 0 auto;
+  }
+  .specializations-section.specializations-section header {
+    margin-bottom: 39px;
+  }
+  .specializations-section.specializations-section header > span {
+    max-width: 355px;
+    margin-top: 22px;
+    font-weight: 400;
+    letter-spacing: 0;
+  }
+  .specializations-section.specializations-section .specialization-detail p {
+    position: relative;
+    top: -8px;
+  }
+  .specializations-section.specializations-section .specializations-list article.is-open {
+    position: relative;
+  }
+  .specializations-section.specializations-section .specializations-list article.is-open::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 330px;
+    height: 355px;
+    background: radial-gradient(circle, #929497 2px, transparent 2.5px) 0 0 / 10px 10px;
+    mask-image: linear-gradient(135deg, transparent 20%, #000 100%);
+    opacity: .7;
+    pointer-events: none;
+  }
+  .specializations-section.specializations-section .specializations-list article.is-open > * {
+    position: relative;
+    z-index: 1;
+  }
+}

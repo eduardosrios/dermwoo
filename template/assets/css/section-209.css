@@ -1,0 +1,54 @@
+/* Section 209 — skin-love collage */
+.skin-love-209{min-height:48rem;padding:4rem 1rem;background:#e8a6ad;color:#fff;text-align:center}.skin-love-209__eyebrow{display:inline-flex;align-items:center;gap:.7rem;padding:.45rem 1rem;border:1px solid #e8a6ad;border-radius:999px;color:#263136;font-family:"Courier New",monospace;font-size:1rem}.skin-love-209 h2{margin:1.9rem 0 4.2rem;font-family:Georgia,"Times New Roman",serif;font-size:clamp(3rem,4.9vw,5.3rem);font-weight:400;letter-spacing:-.06em;line-height:.97}.skin-love-209__collage{display:grid;grid-template-columns:repeat(6,9.4rem);grid-template-rows:9.4rem 9.4rem;gap:1rem;justify-content:center;align-items:center}.skin-love-209__circle{display:block;width:9.4rem;height:9.4rem;overflow:hidden;border-radius:50%}.skin-love-209__circle img{width:100%;height:100%;object-fit:cover}.skin-love-209__circle:nth-child(1) img{object-position:45% center}.skin-love-209__circle:nth-child(2) img{object-position:53% center}.skin-love-209__circle:nth-child(3) img{object-position:58% center}.skin-love-209__circle:nth-child(5){grid-column:2}.skin-love-209__circle:nth-child(6){grid-column:3}.skin-love-209__circle:nth-child(8){grid-column:5}.skin-love-209__pill{grid-column:4 / span 2;display:flex;align-items:center;justify-content:space-between;min-width:21rem;height:6.2rem;padding:0 .5rem 0 2rem;border-radius:999px;background:#fff;color:#263136;font-family:Georgia,"Times New Roman",serif;font-size:1.7rem;text-align:left}.skin-love-209__pill i,.skin-love-209__mark{display:grid;place-items:center;width:5.1rem;height:5.1rem;border-radius:50%;background:#e8a6ad;color:#fff;font-size:1.9rem}.skin-love-209__mark{grid-column:4;width:9.4rem;height:9.4rem;background:#263136;font-size:3.4rem}@media(max-width:850px){.skin-love-209{min-height:0;padding:3rem 1rem}.skin-love-209__collage{grid-template-columns:repeat(3,6rem);grid-template-rows:auto;gap:.6rem}.skin-love-209__circle,.skin-love-209__mark{width:6rem;height:6rem}.skin-love-209__circle:nth-child(5),.skin-love-209__circle:nth-child(6),.skin-love-209__circle:nth-child(8),.skin-love-209__mark{grid-column:auto}.skin-love-209__pill{grid-column:span 2;min-width:0;width:100%;height:4.4rem;font-size:1.15rem}.skin-love-209__pill i{width:3.6rem;height:3.6rem}}
+@media(min-width:851px){.skin-love-209{padding-top:6rem}.skin-love-209 h2{margin:1.1rem 0 5.8rem;font-size:clamp(3rem,4.1vw,4.4rem)}.skin-love-209__pill{min-width:0;width:100%;font-size:1.4rem}}@media(min-width:851px){.skin-love-209 h2{transform:translateY(.2rem) scaleX(.86)}.skin-love-209__collage{transform:translateY(.3rem)}.skin-love-209__circle--top-end{grid-column:6!important}.skin-love-209__circle:nth-child(6){grid-column:2}.skin-love-209__circle:nth-child(7){grid-column:3}.skin-love-209__circle:nth-child(9){grid-column:5}}
+@media(min-width:851px){.skin-love-209__collage{gap:1.18rem}}
+
+/* The pink collage uses the roundel grid and restrained type of its source. */
+.skin-love-209{
+  background:radial-gradient(circle at center,#f799c8 0 39px,transparent 40px) 12px 14px/84px 84px,#f390c2;
+  scroll-margin-top:96px;
+}
+.skin-love-209__eyebrow{
+  min-height:40px;
+  border-color:#c877a5;
+  padding:0 16px;
+  color:#542c43;
+  font-size:14px;
+  letter-spacing:.015em;
+}
+.skin-love-209__eyebrow i{color:#fff;font-size:10px}
+.skin-love-209.skin-love-209 h2{
+  font-family:"Times New Roman",Georgia,serif!important;
+  font-weight:400!important;
+  letter-spacing:-.055em!important;
+}
+.skin-love-209.skin-love-209 .skin-love-209__pill{
+  font-family:Georgia,"Times New Roman",serif!important;
+  color:#542037;
+  letter-spacing:-.055em;
+}
+.skin-love-209__pill i{
+  background:#e53e97;
+  box-shadow:0 0 0 2px #fff,0 3px 16px #a84d7f;
+  font-size:2rem;
+}
+.skin-love-209__mark{background:#54203d;color:#f390c2}
+.skin-love-209__mark i{font-size:4rem}
+.skin-love-209__circle:nth-child(7) img{object-position:50% 50%;transform:scale(1.65)}
+@media(min-width:851px){
+  .skin-love-209 h2{margin:18px 0 91px;font-size:58px!important;line-height:1.02;transform:scaleX(.93)}
+  .skin-love-209__collage{transform:none}
+  .skin-love-209__eyebrow{min-width:324px;justify-content:center}
+  .skin-love-209__pill{transform:translateY(-8px)}
+}
+@media(max-width:850px){
+  .skin-love-209{background:radial-gradient(circle at center,#f799c8 0 25px,transparent 26px) 7px 9px/56px 56px,#f390c2}
+  .skin-love-209 h2{font-size:clamp(2.1rem,7vw,3.5rem)!important}
+  .skin-love-209__eyebrow{font-size:11px}
+  .skin-love-209__pill{padding-left:1rem;font-size:.82rem!important;white-space:nowrap}
+  .skin-love-209__pill i{flex-shrink:0;font-size:1.35rem}
+  .skin-love-209__mark i{font-size:2.5rem}
+}
+@media(max-width:700px){
+  .skin-love-209>.reference-controls{top:auto;bottom:.5rem;transform:none}
+}

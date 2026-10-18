@@ -1,0 +1,90 @@
+/* Section 199 — minimalist values */
+.minimal-values-199 { padding:1.35rem 2rem 1.2rem; background:#fbfcfa; color:#263136; text-align:center; }
+.minimal-values-199 h2 { margin:0; font-family:Georgia,"Times New Roman",serif; font-size:clamp(1.05rem,1.65vw,1.45rem); font-weight:400; }.minimal-values-199 > p{margin:.38rem 0 1.2rem;font-family:Arial,Helvetica,sans-serif;font-size:clamp(1rem,.85vw,.8rem);}
+.minimal-values-199__list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1rem;max-width:27rem;margin:0 auto;}.minimal-values-199__item i{display:grid;place-items:center;width:2.4rem;height:2.4rem;margin:0 auto .36rem;border:1px solid #275c70;border-radius:50%;font-size:1.15rem;}.minimal-values-199__item span{display:block;font-family:Arial,Helvetica,sans-serif;font-size:clamp(1rem,.61vw,.53rem);line-height:1.2;}@media(max-width:500px){.minimal-values-199{padding-right:.6rem;padding-left:.6rem}.minimal-values-199__list{gap:.35rem}}
+
+.minimal-values-199.minimal-values-199 {
+  padding: 20px 12px 15px;
+  background: #ebeae7;
+  color: #343434 !important;
+}
+.minimal-values-199.minimal-values-199 h2 {
+  font-family: Georgia, "Times New Roman", serif !important;
+  font-size: 20px !important;
+  font-weight: 400 !important;
+}
+.minimal-values-199.minimal-values-199 > p {
+  margin: 2px 0 18px;
+  color: #5f5f5f !important;
+  font-size: 12px !important;
+}
+.minimal-values-199.minimal-values-199 .minimal-values-199__list {
+  max-width: 384px;
+}
+.minimal-values-199.minimal-values-199 .minimal-values-199__item i {
+  width: 36px;
+  height: 36px;
+  margin-bottom: 21px;
+  border-color: #777;
+  color: #555 !important;
+  font-size: 17px;
+}
+@media (min-width: 901px) {
+  .minimal-values-199.minimal-values-199 .minimal-values-199__item:nth-child(n + 2):nth-child(-n + 4) i {
+    border-color: transparent;
+    font-size: 28px;
+  }
+  .minimal-values-199.minimal-values-199 .minimal-values-199__item:nth-child(2) i {
+    --fa: "\f700";
+    color: transparent !important;
+    -webkit-text-stroke: .9px #555;
+  }
+  .minimal-values-199.minimal-values-199 .minimal-values-199__item:nth-child(5) i {
+    position: relative;
+    font-size: 15px;
+  }
+  .minimal-values-199.minimal-values-199 .minimal-values-199__item:nth-child(5) i::before {
+    transform: translateY(-4px);
+  }
+  .minimal-values-199.minimal-values-199 .minimal-values-199__item:nth-child(5) i::after {
+    content: "FSC";
+    position: absolute;
+    right: 0;
+    bottom: 3px;
+    left: 0;
+    color: #555;
+    font: 700 6px/1 Arial, Helvetica, sans-serif;
+    text-align: center;
+  }
+}
+.minimal-values-199.minimal-values-199 .minimal-values-199__item span {
+  color: #666 !important;
+  font-size: 8px !important;
+  line-height: 1.2;
+}
+@media (min-width: 700px) {
+  .minimal-values-199.minimal-values-199 .minimal-values-199__list {
+    transform: translateX(-12px);
+  }
+}
+@media (max-width: 500px) {
+  .minimal-values-199.minimal-values-199 .minimal-values-199__item span {
+    font-size: 10px !important;
+  }
+}
+@media (max-width: 900px) {
+  .minimal-values-199.minimal-values-199 {
+    padding-bottom: 120px;
+  }
+  .minimal-values-199.minimal-values-199 > .reference-controls {
+    top: auto;
+    right: 12px;
+    bottom: 12px;
+    transform: none;
+  }
+}
+@media (max-width: 700px) {
+  .minimal-values-199.minimal-values-199 {
+    padding-bottom: 70px;
+  }
+}

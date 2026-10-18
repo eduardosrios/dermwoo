@@ -1,0 +1,81 @@
+.faq-essentials-section{box-sizing:border-box;max-width:none;min-height:50.3125rem;margin:0;padding:7.5rem 6.35rem;display:grid;grid-template-columns:46.8% 53.2%;gap:3rem;background:#fbfcfa;color:#263136}.faq-essentials-section h2{margin:0;font:400 3rem/1.12 Georgia,serif}.faq-essentials-section>div>p{max-width:34rem;margin:1.7rem 0;font:1.2rem/1.4 Arial}.faq-essentials-section>div>a{display:inline-block;padding:1.1rem 2rem;border-radius:2rem;background:#000;color:#fff;text-decoration:none;font:1.1rem Arial}.faq-essentials-list{display:grid;gap:.9rem}.faq-essentials-list article{border-radius:.6rem;background:#fff}.faq-essentials-list button{width:100%;padding:1.2rem;border:0;background:transparent;text-align:left;font:500 1.2rem Arial}.faq-essentials-list button i{float:right;width:2.6rem;height:2.6rem;display:grid;place-items:center;border-radius:50%;background:#fbfcfa}.faq-essentials-list .is-open button i{background:#fbfcfa}.faq-essentials-list article p{margin:0;padding:0 1.45rem 2.65rem;font:1.1rem/1.4 Arial}@media(max-width:700px){.faq-essentials-section{grid-template-columns:1fr;padding:2.5rem 1.25rem}.faq-essentials-section h2{font-size:2rem}}
+
+.faq-essentials-section.faq-essentials-section {
+  background: #f5f6f6;
+  color: #080808 !important;
+}
+.faq-essentials-section.faq-essentials-section h2 {
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-size: 50px !important;
+  line-height: 1.19;
+  letter-spacing: -.035em;
+}
+.faq-essentials-section.faq-essentials-section > div > p {
+  color: #111 !important;
+  font-size: 18px !important;
+  line-height: 1.5;
+}
+.faq-essentials-section.faq-essentials-section > div > a {
+  padding: 14px 29px;
+  font-size: 20px !important;
+}
+.faq-essentials-section.faq-essentials-section .faq-essentials-list button {
+  color: #080808 !important;
+  font-size: 18px !important;
+}
+.faq-essentials-section.faq-essentials-section .faq-essentials-list article p {
+  color: #111 !important;
+  font-size: 16px !important;
+  line-height: 1.5;
+}
+.faq-essentials-section.faq-essentials-section .faq-essentials-list button i {
+  background: #f5f6f6;
+  color: #050505 !important;
+}
+.faq-essentials-section.faq-essentials-section .faq-essentials-list .is-open button i {
+  background: #ccff00;
+}
+@media (max-width: 700px) {
+  .faq-essentials-section.faq-essentials-section { padding-bottom: 100px; }
+  .faq-essentials-section.faq-essentials-section h2 { font-size: 36px !important; }
+  .faq-essentials-section.faq-essentials-section > div > p { font-size: 16px !important; }
+  .faq-essentials-section.faq-essentials-section > .reference-controls {
+    top: auto;
+    right: 20px;
+    bottom: 24px;
+    grid-template-columns: repeat(3, 40px);
+    transform: none;
+  }
+  .faq-essentials-section.faq-essentials-section > .reference-controls a,
+  .faq-essentials-section.faq-essentials-section > .reference-controls button {
+    width: 40px;
+    height: 40px;
+  }
+}
+@media (min-width: 701px) {
+  .faq-essentials-section.faq-essentials-section > div > p {
+    font-size: 19px !important;
+    line-height: 1.42;
+  }
+  .faq-essentials-section.faq-essentials-section .faq-essentials-list article p {
+    font-size: 18px !important;
+    line-height: 1.35;
+    padding-bottom: 33px;
+  }
+}
+@media (min-width: 1100px) {
+  .faq-essentials-section.faq-essentials-section > div > p {
+    margin-bottom: 44px;
+  }
+  .faq-essentials-section.faq-essentials-section > div > a {
+    padding-right: 33px;
+    padding-left: 33px;
+  }
+  .faq-essentials-section.faq-essentials-section .faq-essentials-list button {
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+  .faq-essentials-section.faq-essentials-section .faq-essentials-list article p {
+    padding-bottom: 26px;
+  }
+}

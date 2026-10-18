@@ -1,0 +1,50 @@
+.age-gracefully-panel{position:relative;max-width:82.25rem;min-height:30rem;margin:3rem auto;border-radius:1.2rem;background:#263136;color:#fff;overflow:hidden}.age-gracefully-panel h2{margin:0}.age-gracefully-panel h2 em{position:absolute;top:11.3rem;left:5.5%;font-family:Georgia,'Times New Roman',serif;font-size:clamp(3.7rem,8.6vw,7.6rem);font-weight:400;line-height:.8;letter-spacing:-.07em;white-space:nowrap}.age-gracefully-panel h2 strong{position:absolute;right:6.5%;bottom:-1.8rem;font:400 clamp(3.7rem,9.75vw,9rem)/.9 Arial,sans-serif;letter-spacing:-.09em;white-space:nowrap}.age-gracefully-panel p{position:absolute;bottom:5.7rem;left:5.5%;margin:0;font:600 1rem/1.35 Arial,sans-serif}.age-gracefully-panel>span{position:absolute;top:9rem;right:7.5%;display:flex;align-items:center;gap:.5rem;font:600 1rem Arial,sans-serif;text-transform:capitalize;writing-mode:vertical-rl}.age-gracefully-panel>span i{margin-bottom:.55rem;font-size:1.5rem}@media(max-width:700px){.age-gracefully-panel{min-height:23rem;margin:0;border-radius:0}.age-gracefully-panel h2 em{top:4rem;font-size:max(1rem,14vw)}.age-gracefully-panel h2 strong{right:5%;bottom:2.7rem;font-size:max(1rem,13vw)}.age-gracefully-panel p{bottom:6.7rem;font-size:1rem}.age-gracefully-panel>span{top:3.7rem;right:4%;font-size:1rem}}
+
+.age-gracefully-panel.age-gracefully-panel {
+  background: #301208;
+  color: #fff !important;
+}
+.age-gracefully-panel.age-gracefully-panel h2 em {
+  top: 139px;
+  color: #fff !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 150px !important;
+  font-style: italic;
+  font-weight: 400 !important;
+  letter-spacing: -.055em;
+}
+.age-gracefully-panel.age-gracefully-panel h2 strong {
+  right: 6.6%;
+  bottom: 60px;
+  color: #fff !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 112px !important;
+  font-weight: 700 !important;
+  letter-spacing: -.045em;
+}
+.age-gracefully-panel.age-gracefully-panel p {
+  color: #fff !important;
+  font-size: 14px !important;
+}
+.age-gracefully-panel.age-gracefully-panel > .reference-controls {
+  top: 18px;
+  right: 18px;
+  grid-template-columns: repeat(3, 40px);
+  transform: none;
+}
+.age-gracefully-panel.age-gracefully-panel > .reference-controls a,
+.age-gracefully-panel.age-gracefully-panel > .reference-controls button {
+  width: 40px;
+  height: 40px;
+}
+@media (max-width: 700px) {
+  .age-gracefully-panel.age-gracefully-panel h2 em { top: 120px; font-size: 14vw !important; }
+  .age-gracefully-panel.age-gracefully-panel h2 strong { right: 5%; bottom: 43px; font-size: 13vw !important; }
+  .age-gracefully-panel.age-gracefully-panel > span { top: 125px; }
+  .age-gracefully-panel.age-gracefully-panel > .reference-controls {
+    top: 12px;
+    right: auto;
+    bottom: auto;
+    left: 12px;
+  }
+}

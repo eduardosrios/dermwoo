@@ -1,0 +1,40 @@
+.catalogue-section{box-sizing:border-box;max-width:none;min-height:77.5625rem;margin:0;padding:7rem 5.9rem;background:#fbfcfa;color:#263136}.catalogue-section header{display:flex;justify-content:space-between;gap:3rem}.catalogue-section h2{margin:0;transform:translateY(-.45rem);font:400 3.1rem/1.1 Georgia,serif}.catalogue-section header p{max-width:23rem;margin:1rem 0 0;transform:translate(-.8rem,-.4rem);font:1.2rem/1.4 Arial}.catalogue-section nav{display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap;margin:3.5rem 0;transform:translateY(-.25rem)}.catalogue-section nav a,.catalogue-section nav button{padding:.75rem 1.35rem;border:1px solid #263136;border-radius:2rem;background:transparent;color:#263136;text-decoration:none;font:1rem Arial}.catalogue-section nav .is-current{border:0;background:#fbfcfa}.catalogue-section nav button{margin-left:auto}.catalogue-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3rem;transform:translateY(-.2rem)}.catalogue-grid article{position:relative;padding:.85rem;border-radius:.7rem;background:#fff}.catalogue-grid img{width:100%;height:13.2rem;object-fit:cover;border-radius:.5rem}.catalogue-grid h3{margin:.8rem 0 .35rem;font:500 1.35rem Arial}.catalogue-grid span{display:block;color:#275c70;font:1rem Arial}.catalogue-grid b{display:block;margin-top:1rem;font:500 1.6rem Arial}.catalogue-more{display:block;width:max-content;margin:3.2rem auto 0;padding:1.1rem 2rem;transform:translateY(-.5rem);border-radius:2rem;background:#000;color:#fff;text-decoration:none;font:1.1rem Arial}@media(max-width:700px){.catalogue-section{padding:2.5rem 1.25rem}.catalogue-section header{display:block}.catalogue-section header p{margin-top:1rem}.catalogue-grid{grid-template-columns:repeat(2,1fr)}}
+/* Section 152: source-sized product catalogue. */
+.catalogue-section{max-width:1453px;min-height:1243px;margin:auto;padding:110px 93px 57px;background:#f6f7f7;color:#050505}
+.catalogue-section.catalogue-section h2{font-family:Georgia,'Times New Roman',serif!important;font-size:50px;font-weight:400;line-height:1.19;letter-spacing:-.012em}
+.catalogue-section header p{max-width:380px;margin:8px 0 0;transform:none;color:#131313;font-size:19px;line-height:1.42}
+.catalogue-section nav{gap:20px;margin:48px 0 51px;transform:none}
+.catalogue-section nav a,.catalogue-section nav button{padding:13px 20px;border-color:#111;color:#111;font-size:16px}
+.catalogue-section nav .is-current{background:#d7ff00}
+.catalogue-section nav button{min-width:190px}
+.catalogue-grid{gap:20px;transform:none}
+.catalogue-grid article{min-width:0;padding:12px 12px 17px;border-radius:17px}
+.catalogue-grid img{display:block;width:100%;height:210px;border-radius:11px;object-fit:cover}
+.catalogue-grid h3{margin:10px 45px 4px 0;color:#070707;font-size:21px;font-weight:600;line-height:1.1}
+.catalogue-grid span{color:#777;font-size:15px}
+.catalogue-grid b{margin-top:15px;color:#050505;font-size:24px;font-weight:600}
+.catalogue-grid b del{color:#d2d2d2;font-size:14px;font-weight:400}
+.catalogue-grid article>button{position:absolute;right:12px;top:232px;display:grid;width:36px;height:36px;place-items:center;border:0;border-radius:50%;background:#d7ff00;color:#101010;font-size:17px}
+.catalogue-more{margin:50px auto 0;padding:14px 30px;transform:none;font-size:20px}
+.catalogue-section.catalogue-section>.reference-controls{display:grid;grid-template-columns:repeat(4,48px);gap:7px;width:auto;margin:0;background:transparent}
+.catalogue-section.catalogue-section>.reference-controls a,.catalogue-section.catalogue-section>.reference-controls button{box-sizing:border-box;min-width:0;width:48px;height:48px;padding:0;border:3px solid #fff;border-radius:50%;background:rgba(0,0,0,.56);color:#fff;font:800 16px/1 Manrope,Arial,sans-serif}
+@media(min-width:701px){.catalogue-section.catalogue-section>.reference-controls{position:absolute;top:20px;right:20px;transform:none}}
+@media(max-width:700px){
+.catalogue-section{min-height:0;padding:48px 18px 60px}
+.catalogue-section.catalogue-section h2{font-size:33px}
+.catalogue-section header p{max-width:none;margin-top:24px;font-size:16px}
+.catalogue-section nav{gap:9px;margin:28px 0 30px}
+.catalogue-section nav a,.catalogue-section nav button{padding:10px 13px;font-size:14px}
+.catalogue-section nav button{min-width:0;margin-left:0}
+.catalogue-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.catalogue-grid article{padding:8px 8px 12px}
+.catalogue-grid img{height:140px}
+.catalogue-grid h3{margin:9px 0 5px;font-size:15px}
+.catalogue-grid span{font-size:11px}
+.catalogue-grid b{margin-top:10px;font-size:19px}
+.catalogue-grid article>button{top:155px;right:8px;width:26px;height:26px;font-size:13px}
+.catalogue-more{margin-top:32px;font-size:16px}
+.catalogue-section>.reference-controls{position:static;grid-template-columns:repeat(4,48px);gap:6px;transform:none;width:max-content;margin:22px 0 0 auto}
+.catalogue-section>.reference-controls a,.catalogue-section>.reference-controls button{width:48px;height:48px;padding:0}
+}
+@media(max-width:700px){.catalogue-section.catalogue-section>.reference-controls{position:static;transform:none;width:max-content;margin:22px 0 0 auto}}

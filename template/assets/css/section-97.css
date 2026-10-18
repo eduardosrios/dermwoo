@@ -1,0 +1,58 @@
+.care-values-section{background:#fbfcfa;color:#263136;padding:3.75rem 0 0}.care-values-section h2{margin:0 1.5rem 3.25rem;font:400 3.1rem/1.05 Arial,sans-serif;letter-spacing:-.08em}.care-values-section h2 em{color:#275c70;font-style:normal}.care-values-section>div{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #275c70}.care-values-section article{min-height:10rem;border-right:1px solid #275c70;padding:3.2rem 2rem}.care-values-section article:last-child{border-right:0}.care-values-section i{display:grid;width:3.6rem;height:3.6rem;border:1px solid #275c70;border-radius:50%;font-size:1.05rem;place-items:center}.care-values-section h3{margin:3.7rem 0 1.1rem;font:500 clamp(1.15rem,1.45vw,1.7rem) Arial,sans-serif;letter-spacing:-.055em}.care-values-section p{margin:0;color:#275c70;font:400 1rem/1.45 Arial,sans-serif}@media(max-width:800px){.care-values-section{padding-top:3rem}.care-values-section h2{margin:0 1rem 3rem;font-size:3rem}.care-values-section>div{grid-template-columns:1fr 1fr}.care-values-section article{min-height:14rem;padding:1.5rem 1rem;border-bottom:1px solid #275c70}.care-values-section article:nth-child(2){border-right:0}.care-values-section h3{margin:2rem 0 .7rem;font-size:1.1rem}.care-values-section p{font-size:1rem}}
+
+.care-values-section.care-values-section {
+  padding-top: 72px;
+  padding-bottom: 75px;
+  background: #fafafa;
+  color: #101010 !important;
+}
+.care-values-section.care-values-section h2 {
+  margin-bottom: 63px;
+  color: #101010 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 49.5px !important;
+  font-weight: 400 !important;
+  line-height: 1.27;
+  letter-spacing: -.02em;
+}
+.care-values-section.care-values-section h2 em {
+  color: #b7b7b7 !important;
+}
+.care-values-section.care-values-section > div {
+  border-top-color: #dedede;
+}
+.care-values-section.care-values-section article {
+  min-height: 136px;
+  padding: 28px 32px 22px;
+  border-right-color: #dedede;
+}
+.care-values-section.care-values-section i {
+  width: 36px;
+  height: 36px;
+  border-color: #d5d5d5;
+  color: #121212 !important;
+  font-size: 14px;
+}
+.care-values-section.care-values-section h3 {
+  margin: 36px 0 10px;
+  color: #111 !important;
+  font-size: 18px !important;
+  font-weight: 500 !important;
+  letter-spacing: -.02em;
+}
+.care-values-section.care-values-section p {
+  color: #898989 !important;
+  font-size: 14px !important;
+}
+@media (max-width: 800px) {
+  .care-values-section.care-values-section { padding-top: 48px; padding-bottom: 48px; }
+  .care-values-section.care-values-section h2 {
+    margin: 0 16px 48px;
+    font-size: clamp(36px, 6vw, 48px) !important;
+  }
+  .care-values-section.care-values-section article {
+    min-height: 230px;
+    padding: 24px 16px 40px;
+    border-bottom-color: #dedede;
+  }
+}

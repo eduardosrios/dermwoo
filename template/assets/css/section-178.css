@@ -1,0 +1,113 @@
+.aloa-legal-footer-178 { width:100vw; min-height:26.4rem; margin-left:calc(50% - 50vw); padding:5.6rem 3.1rem 1.95rem; background:#263136; color:#fbfcfa; }
+.aloa-legal-footer-178__main { display:grid; grid-template-columns:59% 41%; align-items:start; min-height:15.95rem; }
+.aloa-legal-footer-178__wordmark { margin:-1.25rem 0 0; font-family:Georgia,serif; font-size:clamp(9rem,18.3vw,16rem); font-weight:400; letter-spacing:-.115em; line-height:.85; transform:scaleX(.52); transform-origin:top left; white-space:nowrap; }
+.aloa-legal-footer-178__links { display:grid; row-gap:3.5rem; padding-top:.56rem; }
+.aloa-legal-footer-178__row { display:grid; grid-template-columns:7.35rem auto; align-items:center; }
+.aloa-legal-footer-178__row > span { display:flex; align-items:center; justify-content:space-between; }
+.aloa-legal-footer-178__row--shop > span { width:23rem; }
+.aloa-legal-footer-178__row--support > span { width:26rem; }
+.aloa-legal-footer-178__row--company > span { width:17.6rem; }
+.aloa-legal-footer-178__links b { color:#275c70; font-size:1rem; font-weight:500; text-transform:uppercase; }
+.aloa-legal-footer-178__links a { color:#275c70; font-size:1rem; letter-spacing:-.035em; line-height:1; text-decoration:none; white-space:nowrap; }
+.aloa-legal-footer-178__legal { display:flex; justify-content:space-between; padding-top:1.78rem; border-top:1px solid #275c70; color:#275c70; font-size:1rem; }
+.aloa-legal-footer-178__legal p:last-child { width:31.4rem; margin-right:2rem; }
+.aloa-legal-footer-178__legal p { margin:0; }
+@media(max-width:900px){.aloa-legal-footer-178{padding:3.5rem 1.25rem 1.25rem}.aloa-legal-footer-178__main{grid-template-columns:1fr;gap:3rem;min-height:0}.aloa-legal-footer-178__wordmark{font-size:clamp(4.5rem,16vw,7rem);transform:none}.aloa-legal-footer-178__links{gap:1.6rem}.aloa-legal-footer-178__row{grid-template-columns:5rem minmax(0,1fr)}.aloa-legal-footer-178__row>span,.aloa-legal-footer-178__row--shop>span,.aloa-legal-footer-178__row--support>span,.aloa-legal-footer-178__row--company>span{width:auto;gap:1rem;flex-wrap:wrap}.aloa-legal-footer-178__legal{flex-direction:column;gap:1rem;font-size:1rem}.aloa-legal-footer-178__legal p:last-child{width:auto;margin-right:0}}
+
+.aloa-legal-footer-178.aloa-legal-footer-178 {
+  min-height: 436px;
+  padding: 80px 48px 0;
+  background: #1f1f1f;
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__main {
+  min-height: 270px;
+  grid-template-columns: 59% minmax(0, 1fr);
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__wordmark {
+  margin: 0;
+  color: #fff !important;
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-size: clamp(100px, 11vw, 158px) !important;
+  font-weight: 400 !important;
+  letter-spacing: -.1em;
+  line-height: .95;
+  transform: translateY(-20px) scale(.87, 1.62);
+  transform-origin: top left;
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__links {
+  row-gap: 26px;
+  padding-top: 4px;
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__row {
+  grid-template-columns: 118px minmax(0, 1fr);
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__links b {
+  color: #767676 !important;
+  font-size: 12px !important;
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__links a {
+  color: #c8c8c8 !important;
+  font-family: Arial, Helvetica, sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__row > span {
+  gap: 15px;
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__legal {
+  padding-top: 27px;
+  border-top-color: #454545;
+  color: #858585 !important;
+  font-size: 11px !important;
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 > .reference-controls {
+  top: auto;
+  right: 14px;
+  bottom: 12px;
+  grid-template-columns: repeat(3, 40px);
+  transform: none;
+}
+.aloa-legal-footer-178.aloa-legal-footer-178 > .reference-controls a,
+.aloa-legal-footer-178.aloa-legal-footer-178 > .reference-controls button {
+  width: 40px;
+  height: 40px;
+}
+@media (max-width: 900px) {
+  .aloa-legal-footer-178.aloa-legal-footer-178 { padding: 40px 20px 92px; }
+  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__main { grid-template-columns: 1fr; gap: 36px; }
+  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__wordmark { font-size: clamp(64px, 12vw, 110px) !important; }
+  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__row { grid-template-columns: 90px minmax(0, 1fr); }
+  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__links { row-gap: 24px; }
+  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__wordmark { transform: scaleX(.8); }
+}
+@media (min-width: 901px) {
+  .aloa-legal-footer-178.aloa-legal-footer-178 {
+    min-height: 424px;
+  }
+  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__main {
+    min-height: 265px;
+  }
+  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__legal {
+    padding-top: 25px;
+  }
+  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__legal p:first-child {
+    font-family: Arial, Helvetica, sans-serif !important;
+    font-size: 12px !important;
+    letter-spacing: -.02em;
+    text-transform: uppercase;
+  }
+  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__legal p:last-child {
+    width: 535px;
+    margin-right: 0;
+    font-family: 'Arial Narrow', Arial, sans-serif;
+    font-size: 12px !important;
+    letter-spacing: -.02em;
+    white-space: nowrap;
+  }
+  .aloa-legal-footer-178.aloa-legal-footer-178 > .reference-controls {
+    top: 18px;
+    right: 14px;
+    bottom: auto;
+    grid-template-columns: repeat(4, 40px);
+  }
+}

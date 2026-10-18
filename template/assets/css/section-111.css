@@ -1,0 +1,222 @@
+.premium-process-section{background:#fbfcfa;padding:5.3rem 1.5rem 5rem;color:#263136}.premium-process-wrap{max-width:68rem;margin:auto}.premium-process-section header{text-align:center}.premium-process-section header p{margin:0 0 2rem;font:italic 1rem/1 Georgia,'Times New Roman',serif}.premium-process-section header h2{margin:0;font:400 3rem/1.06 Georgia,'Times New Roman',serif}.premium-process-section header span{display:block;margin-top:2rem;color:#e8a6ad;font:400 1rem/1.4 Arial,sans-serif}.premium-process-content{display:grid;grid-template-columns:1.18fr .82fr;gap:6.2rem;margin-top:4.5rem;align-items:center}.premium-process-images{position:relative;min-height:32rem}.premium-process-images figure{position:absolute;overflow:hidden;margin:0;border-radius:1.15rem;background:#e8a6ad}.premium-process-images figure:first-child{top:0;left:0;width:67%;height:26rem}.premium-process-images figure:last-child{right:0;bottom:0;width:65%;height:23rem;border:8px solid #fbfcfa}.premium-process-images img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 26%;filter:saturate(.72)}.premium-process-images figure:first-child img{filter:saturate(.48) brightness(1.08)}.premium-process-images figure:last-child img{object-position:center 20%}.premium-process-steps{position:relative;margin:0;padding:0;list-style:none}.premium-process-steps:before{content:"";position:absolute;top:.1rem;bottom:.1rem;left:.5rem;width:.35rem;border-radius:2rem;background:#e8a6ad}.premium-process-steps li{position:relative;display:grid;grid-template-columns:4.2rem 1fr;gap:1.25rem;padding:0 0 2.5rem}.premium-process-steps li:last-child{padding-bottom:0}.premium-process-steps li.is-active:before{content:"";position:absolute;top:0;bottom:2.1rem;left:.5rem;width:.35rem;border-radius:2rem;background:#263136}.premium-process-steps i{position:relative;z-index:1;width:3.2rem;height:3.2rem;display:grid;place-items:center;border-radius:50%;color:#263136;font-size:1.2rem}.premium-process-steps .is-active i{background:#263136;color:#fff}.premium-process-steps h3{margin:.22rem 0 .75rem;font:400 1.72rem/1.08 Georgia,'Times New Roman',serif}.premium-process-steps p{margin:0;color:#e8a6ad;font:400 1rem/1.5 Arial,sans-serif}@media(max-width:800px){.premium-process-section header h2{font-size:2.35rem}.premium-process-content{gap:3rem}.premium-process-steps h3{font-size:1.35rem}.premium-process-steps li{grid-template-columns:3.5rem 1fr}}@media(max-width:600px){.premium-process-section{padding:3.5rem 1.25rem}.premium-process-section header h2{font-size:1.95rem}.premium-process-section header span{font-size:1rem}.premium-process-content{grid-template-columns:1fr;margin-top:3rem}.premium-process-images{min-height:23rem}.premium-process-images figure:first-child{height:19rem}.premium-process-images figure:last-child{height:16rem}.premium-process-steps{margin-top:1rem}}
+
+/* Section 111: warm process layout with a distinct timeline gutter. */
+.premium-process-section.premium-process-section {
+  background: #f8eee4;
+  color: #3a201d;
+  padding: 121px 24px 110px;
+}
+.premium-process-section.premium-process-section .premium-process-wrap {
+  max-width: 1729px;
+}
+.premium-process-section.premium-process-section header p {
+  margin: 0 0 48px;
+  font: 400 20px/1.2 Georgia, 'Times New Roman', serif;
+  font-family: Georgia, 'Times New Roman', serif !important;
+}
+.premium-process-section.premium-process-section header h2 {
+  margin: 0;
+  font: 400 64px/1.12 Georgia, 'Times New Roman', serif;
+  font-family: Georgia, 'Times New Roman', serif !important;
+  letter-spacing: .005em;
+}
+.premium-process-section.premium-process-section header span {
+  margin-top: 47px;
+  color: #655b57;
+  font: 400 24px/1.55 Arial, sans-serif;
+}
+.premium-process-section.premium-process-section .premium-process-content {
+  grid-template-columns: minmax(0, 950px) minmax(0, 1fr);
+  gap: 140px;
+  margin-top: 56px;
+  align-items: start;
+}
+.premium-process-section.premium-process-section .premium-process-images {
+  min-height: 644px;
+}
+.premium-process-section.premium-process-section .premium-process-images figure {
+  border-radius: 16px;
+  background: #f8eee4;
+}
+.premium-process-section.premium-process-section .premium-process-images figure:first-child {
+  height: 540px;
+}
+.premium-process-section.premium-process-section .premium-process-images figure:last-child {
+  height: 473px;
+  border-color: #f8eee4;
+}
+.premium-process-section.premium-process-section .premium-process-images img,
+.premium-process-section.premium-process-section .premium-process-images figure:first-child img {
+  filter: none;
+}
+.premium-process-section.premium-process-section .premium-process-images figure:first-child img {
+  transform: scaleX(-1);
+}
+.premium-process-section.premium-process-section .premium-process-images figure:last-child img {
+  transform: scale(1.35);
+  transform-origin: left center;
+}
+.premium-process-section.premium-process-section .premium-process-steps::before {
+  left: 8px;
+  bottom: 24px;
+  width: 7px;
+  background: #ded3cc;
+}
+.premium-process-section.premium-process-section .premium-process-steps li {
+  grid-template-columns: 84px minmax(0, 1fr);
+  gap: 30px;
+  min-height: 177px;
+  padding: 0 0 35px 64px;
+}
+.premium-process-section.premium-process-section .premium-process-steps li:last-child {
+  min-height: 120px;
+}
+.premium-process-section.premium-process-section .premium-process-steps li.is-active::before {
+  left: 8px;
+  bottom: 0;
+  width: 7px;
+  background: #3a201d;
+}
+.premium-process-section.premium-process-section .premium-process-steps i {
+  width: 84px;
+  height: 84px;
+  color: #3a201d;
+  font-size: 31px;
+}
+.premium-process-section.premium-process-section .premium-process-steps .is-active i {
+  background: #3a201d;
+  color: white;
+}
+.premium-process-section.premium-process-section .premium-process-steps h3 {
+  margin: 4px 0 22px;
+  font: 400 36px/1.15 Georgia, 'Times New Roman', serif;
+  font-family: Georgia, 'Times New Roman', serif !important;
+}
+.premium-process-section.premium-process-section .premium-process-steps p {
+  color: #766e69;
+  font: 400 20px/1.45 Arial, sans-serif;
+}
+.premium-process-section.premium-process-section > .reference-controls {
+  top: 14px;
+  right: 14px;
+  transform: none;
+}
+@media (min-width: 1800px) {
+  .premium-process-section.premium-process-section .premium-process-content,
+  .premium-process-section.premium-process-section .premium-process-steps {
+    height: 644px;
+  }
+}
+@media (min-width: 1001px) and (max-width: 1799px) {
+  .premium-process-section.premium-process-section {
+    padding: 6.22vw 1.23vw 5.65vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-wrap {
+    max-width: 89vw;
+  }
+  .premium-process-section.premium-process-section header p {
+    margin-bottom: 2.47vw;
+    font-size: 1.03vw;
+  }
+  .premium-process-section.premium-process-section header h2 {
+    font-size: 3.29vw;
+  }
+  .premium-process-section.premium-process-section header span {
+    margin-top: 2.42vw;
+    font-size: 1.23vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-content {
+    grid-template-columns: minmax(0, 55%) minmax(0, 1fr);
+    gap: 7.2vw;
+    margin-top: 3.85vw;
+    height: 33.11vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps {
+    height: 33.11vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-images {
+    min-height: 33.11vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-images figure:first-child {
+    height: 27.76vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-images figure:last-child {
+    height: 24.32vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps::before,
+  .premium-process-section.premium-process-section .premium-process-steps li.is-active::before {
+    left: .41vw;
+    width: .36vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps::before {
+    bottom: 1.23vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps li {
+    grid-template-columns: 4.32vw minmax(0, 1fr);
+    gap: 1.54vw;
+    min-height: 9.1vw;
+    padding: 0 0 1.8vw 3.29vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps li:last-child {
+    min-height: 6.17vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps i {
+    width: 4.32vw;
+    height: 4.32vw;
+    font-size: 1.59vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps h3 {
+    margin: .21vw 0 1.13vw;
+    font-size: 1.85vw;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps p {
+    font-size: 1.03vw;
+  }
+}
+@media (max-width: 1000px) {
+  .premium-process-section.premium-process-section .premium-process-content {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+@media (max-width: 700px) {
+  .premium-process-section.premium-process-section {
+    padding: 58px 20px 110px;
+  }
+  .premium-process-section.premium-process-section header h2 {
+    font-size: clamp(30px, 8vw, 42px);
+  }
+  .premium-process-section.premium-process-section header span {
+    font-size: 16px;
+  }
+  .premium-process-section.premium-process-section .premium-process-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .premium-process-section.premium-process-section .premium-process-images {
+    min-height: 350px;
+  }
+  .premium-process-section.premium-process-section .premium-process-images figure:first-child {
+    height: 300px;
+  }
+  .premium-process-section.premium-process-section .premium-process-images figure:last-child {
+    height: 260px;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps li {
+    grid-template-columns: 46px minmax(0, 1fr);
+    gap: 10px;
+    padding-left: 30px;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps i {
+    width: 46px;
+    height: 46px;
+    font-size: 20px;
+  }
+  .premium-process-section.premium-process-section .premium-process-steps h3 {
+    font-size: 24px;
+  }
+  .premium-process-section.premium-process-section > .reference-controls {
+    top: auto;
+    bottom: 16px;
+  }
+}

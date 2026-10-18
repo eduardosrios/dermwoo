@@ -1,0 +1,37 @@
+.serum-catalogue-174 { padding: 6rem 3.1rem 5.5rem; background:#fff; color:#263136; }
+.serum-catalogue-174__grid { display:grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap:.85rem; align-items:end; }
+.serum-catalogue-174__intro { align-self:start; padding-top:.1rem; }
+.serum-catalogue-174__intro h2 { margin:0; font-family:Georgia,serif; font-size:clamp(3rem,4.1vw,4.25rem); font-weight:400; letter-spacing:-.075em; line-height:.9; }
+.serum-catalogue-174__intro p { max-width:20rem; margin:1.45rem 0 8.4rem; color:#e8a6ad; font-size:1rem; line-height:1.35; }
+.serum-catalogue-174__intro a { color:inherit; text-underline-offset:.25rem; }
+.serum-catalogue-174__card { position:relative; min-width:0; }
+.serum-catalogue-174__card img { display:block; width:100%; height:21.8rem; object-fit:cover; }
+.serum-catalogue-174__card--featured { position:relative; top:.44rem; grid-column:3; }
+.serum-catalogue-174__card--featured img { height:21.8rem; }
+.serum-catalogue-174__card--wide { grid-column:span 1; }
+.serum-catalogue-174__card--blank { grid-column:span 1; }
+.serum-catalogue-174__card button { position:absolute; right:.75rem; bottom:2.8rem; display:grid; width:2.55rem; height:2.55rem; place-items:center; border:0; border-radius:50%; background:#fff; color:#263136; }
+.serum-catalogue-174__card button i { font-size:1rem; }
+.serum-catalogue-174__meta { display:flex; justify-content:space-between; gap:.75rem; margin-top:1.05rem; font-size:1rem; }
+.serum-catalogue-174__meta h3 { margin:0; font-size:1rem; font-weight:400; letter-spacing:-.04em; }
+.serum-catalogue-174__meta span { white-space:nowrap; }
+.serum-catalogue-174__lower { display:grid; grid-template-columns:repeat(4,1fr); gap:.85rem; margin-top:0; }
+.serum-catalogue-174__lower .serum-catalogue-174__card img { height:21.8rem; }
+@media(max-width:850px){.serum-catalogue-174{padding:3rem 1.25rem}.serum-catalogue-174__grid,.serum-catalogue-174__lower{grid-template-columns:1fr 1fr}.serum-catalogue-174__intro{grid-column:span 2}.serum-catalogue-174__intro p{margin-bottom:2.5rem}.serum-catalogue-174__card--featured{grid-column:auto}.serum-catalogue-174__card--blank{display:none}.serum-catalogue-174__card img,.serum-catalogue-174__lower .serum-catalogue-174__card img{height:52vw}}
+/* Section 174: restrained editorial serum catalogue. */
+.serum-catalogue-174{max-width:1400px;margin:auto;color:#181818}
+.serum-catalogue-174 .serum-catalogue-174__intro h2{font-family:'Times New Roman',serif!important;font-size:60px;font-weight:400;letter-spacing:-.04em;line-height:.95}
+.serum-catalogue-174__intro p{max-width:340px;margin-top:12px;color:#666;font-size:15px;line-height:1.35}
+.serum-catalogue-174__intro a{font-size:14px}
+.serum-catalogue-174__card button{color:#111}
+.serum-catalogue-174__meta{color:#3f3f3f;font-size:15px}
+.serum-catalogue-174__meta h3{font-size:15px;letter-spacing:-.02em}
+@media(max-width:850px){
+.serum-catalogue-174 .serum-catalogue-174__intro h2{font-size:42px}
+.serum-catalogue-174__intro p{margin:16px 0 25px}
+.serum-catalogue-174__lower{gap:16px;margin-top:32px}
+.serum-catalogue-174__meta{font-size:13px}
+.serum-catalogue-174__meta h3{font-size:13px}
+.serum-catalogue-174>.reference-controls{position:static;grid-template-columns:repeat(4,48px);gap:6px;transform:none;width:max-content;margin:22px 0 0 auto}
+.serum-catalogue-174>.reference-controls a,.serum-catalogue-174>.reference-controls button{width:48px;height:48px;padding:0}
+}

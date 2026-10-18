@@ -1,0 +1,33 @@
+.beauty-services-section{overflow:hidden;background:#fbfcfa;color:#263136;padding:4.8rem 0 5.2rem}.beauty-services-section h2{margin:0 0 3.25rem;text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:clamp(2.25rem,4vw,4.15rem);font-weight:400;letter-spacing:-.06em}.beauty-services-section__rail{display:flex;gap:1.55rem;width:max-content;margin-left:calc(50% - 42.5rem)}.beauty-services-section__rail article{width:16.8rem;flex:0 0 16.8rem}.beauty-services-section__rail img{display:block;width:100%;height:19.35rem;object-fit:cover;filter:saturate(.68) brightness(.98)}.beauty-services-section__rail article:nth-child(2) img,.beauty-services-section__rail article:nth-child(3) img{object-position:50% 20%}.beauty-services-section__rail div{padding:.78rem .05rem 0;border-bottom:1px solid #e8a6ad}.beauty-services-section__rail h3{margin:0;font-family:Georgia,'Times New Roman',serif;font-size:1.17rem;font-weight:400;letter-spacing:-.03em}.beauty-services-section__rail p{margin:.38rem 0 .75rem;font-family:Arial,sans-serif;font-size:1rem;color:#e8a6ad;letter-spacing:.02em}.beauty-services-section__rail a{display:block;padding-bottom:.62rem;color:#263136;font-family:Arial,sans-serif;font-size:1rem;text-decoration:none}.beauty-services-section__progress{width:12.1rem;height:1px;margin:3.1rem auto 0;background:#e8a6ad}.beauty-services-section__progress i{display:block;width:38%;height:1px;background:#263136}@media(max-width:700px){.beauty-services-section{padding:3.25rem 0 3.5rem}.beauty-services-section h2{margin-bottom:2.1rem}.beauty-services-section__rail{gap:1rem;margin-left:1rem}.beauty-services-section__rail article{width:13.8rem;flex-basis:13.8rem}.beauty-services-section__rail img{height:16rem}}
+/* Section 80: alternating editorial service cards. */
+.beauty-services-section{box-sizing:border-box;max-width:1400px;margin:auto;padding:62px 0 36px;background:#faf7f2;color:#211d1c}
+.beauty-services-section.beauty-services-section h2{margin:0 0 48px;font-family:Georgia,'Times New Roman',serif!important;font-size:58px;font-weight:400;letter-spacing:-.045em}
+.beauty-services-section__rail{gap:24px;margin-left:47px}
+.beauty-services-section__rail article{display:flex;flex-direction:column;width:316px;flex-basis:316px}
+.beauty-services-section__rail article:nth-child(odd) img{order:2}
+.beauty-services-section__rail article:nth-child(odd) div{order:1}
+.beauty-services-section__rail img{height:417px;filter:none;object-fit:cover}
+.beauty-services-section__rail article:nth-child(1) img{object-position:center}
+.beauty-services-section__rail article:nth-child(2) img{object-position:center}
+.beauty-services-section__rail article:nth-child(3) img{object-position:center}
+.beauty-services-section__rail article:nth-child(4) img{object-position:center 28%}
+.beauty-services-section__rail div{box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;height:160px;padding:8px 5px 0;border:0;text-align:center}
+.beauty-services-section__rail article:nth-child(even) div{padding-top:22px}
+.beauty-services-section.beauty-services-section .beauty-services-section__rail h3{font-family:Georgia,'Times New Roman',serif!important;font-size:23px;font-weight:400;letter-spacing:-.02em}
+.beauty-services-section__rail p{margin:8px 0 13px;color:#2f2b29;font-size:15px;letter-spacing:0}
+.beauty-services-section__rail a{width:205px;padding:9px 0 11px;border-top:1px solid #736d68;border-bottom:1px solid #736d68;color:#2f2b29;font-size:14px}
+.beauty-services-section__progress{width:910px;margin:45px 0 0 47px;background:#807b76}
+.beauty-services-section__progress i{width:67%;background:#807b76}
+@media(max-width:700px){
+.beauty-services-section{padding:42px 0 45px}
+.beauty-services-section.beauty-services-section h2{margin-bottom:35px;font-size:42px}
+.beauty-services-section__rail{gap:16px;margin-left:18px}
+.beauty-services-section__rail article{width:245px;flex-basis:245px}
+.beauty-services-section__rail img{height:320px}
+.beauty-services-section__rail div{height:143px}
+.beauty-services-section.beauty-services-section .beauty-services-section__rail h3{font-size:19px}
+.beauty-services-section__rail a{width:175px}
+.beauty-services-section__progress{width:75%;margin:34px 0 0 18px}
+.beauty-services-section>.reference-controls{position:static;grid-template-columns:repeat(4,48px);gap:6px;transform:none;width:max-content;margin:22px 18px 0 auto}
+.beauty-services-section>.reference-controls a,.beauty-services-section>.reference-controls button{width:48px;height:48px;padding:0}
+}

@@ -1,0 +1,200 @@
+.client-voice-section{background:#fbfcfa;padding:5rem 1.5rem;color:#263136}.client-voice-wrap{position:relative;max-width:68rem;min-height:35rem;margin:auto;display:grid;place-items:center;padding:4rem 7rem;border-radius:1.5rem;background:#e8a6ad}.client-voice-content{text-align:center}.client-voice-content h2{margin:0;font:400 2.05rem/1.17 Georgia,'Times New Roman',serif;letter-spacing:.005em}.client-voice-content>p{margin:3.45rem 0 .4rem;font:400 1.15rem/1 Arial,sans-serif}.client-voice-content>span{color:#e8a6ad;font:400 1rem/1 Arial,sans-serif}.client-voice-arrow{position:absolute;top:50%;width:4rem;height:4rem;padding:0;border-radius:50%;background:transparent;border:1px solid #263136;color:#263136;font-size:1rem;transform:translateY(-50%);cursor:pointer}.client-voice-arrow.is-previous{left:4.8rem}.client-voice-arrow.is-next{right:4.8rem;border:0;background:#263136;color:#fff}.client-voice-avatars{display:flex;justify-content:center;gap:.75rem;margin-top:3rem}.client-voice-avatars button{width:4.1rem;height:4.1rem;padding:0;overflow:hidden;border:0;border-radius:.45rem;background:#e8a6ad;opacity:.47;cursor:pointer}.client-voice-avatars button.is-active{opacity:1}.client-voice-avatars img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 25%;filter:saturate(.65)}.client-voice-avatars button:nth-child(2) img{object-position:68% 30%;filter:saturate(.35)}.client-voice-avatars button:nth-child(3) img{object-position:30% 20%;filter:sepia(.18) saturate(.65)}.client-voice-avatars button:nth-child(5) img{filter:saturate(.8) hue-rotate(325deg)}.client-voice-avatars button:nth-child(6) img{object-position:75% 18%;filter:grayscale(.25)}.client-voice-pager{display:flex;justify-content:center;gap:.32rem;margin-top:1rem}.client-voice-pager i{width:.55rem;height:.55rem;border-radius:50%;background:#e8a6ad}.client-voice-pager i.is-active{width:2rem;border-radius:2rem;background:#263136}@media(max-width:720px){.client-voice-wrap{min-height:31rem;padding:3rem 5.5rem}.client-voice-content h2{font-size:1.65rem}.client-voice-arrow.is-previous{left:1.5rem}.client-voice-arrow.is-next{right:1.5rem}.client-voice-avatars{gap:.4rem}.client-voice-avatars button{width:3rem;height:3rem}}@media(max-width:480px){.client-voice-section{padding:3rem 1.25rem}.client-voice-wrap{padding:3rem 1.3rem 5.5rem;min-height:28rem}.client-voice-content h2{font-size:1.38rem}.client-voice-content>p{margin-top:2.2rem}.client-voice-arrow{top:auto;bottom:1.2rem;width:3.1rem;height:3.1rem;transform:none}.client-voice-arrow.is-previous{left:calc(50% - 3.7rem)}.client-voice-arrow.is-next{right:calc(50% - 3.7rem)}.client-voice-avatars button{width:2rem;height:2rem}.client-voice-avatars button:nth-child(n+6){display:none}}
+
+/* Section 112: testimony card, distinct from the shared stage palette. */
+.client-voice-section.client-voice-section {
+  position: relative;
+  padding: 96px 24px 67px;
+  background: #f7eee5;
+  color: #3a201d;
+}
+.client-voice-section.client-voice-section .client-voice-wrap {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1208px;
+  min-height: 438px;
+  padding: 46px 80px 42px;
+  border-radius: 24px;
+  background: #f4e6dd;
+}
+.client-voice-section.client-voice-section .client-voice-content h2 {
+  font: 400 34px/1.1 Georgia, 'Times New Roman', serif;
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-size: 34px !important;
+  letter-spacing: 0;
+}
+.client-voice-section.client-voice-section .client-voice-content > p {
+  margin: 48px 0 6px;
+  font: 400 17px/1.2 Arial, sans-serif;
+}
+.client-voice-section.client-voice-section .client-voice-content > span {
+  color: #aa9b96;
+  font: 400 13px/1.2 Arial, sans-serif;
+}
+.client-voice-section.client-voice-section .client-voice-arrow {
+  width: 48px;
+  height: 48px;
+  border-color: #3a201d;
+  color: #3a201d;
+}
+.client-voice-section.client-voice-section .client-voice-arrow.is-previous {
+  left: 58px;
+}
+.client-voice-section.client-voice-section .client-voice-arrow.is-next {
+  right: 58px;
+  background: #3a201d;
+  color: white;
+}
+.client-voice-section.client-voice-section .client-voice-avatars {
+  gap: 9px;
+  margin-top: 27px;
+}
+.client-voice-section.client-voice-section .client-voice-avatars button {
+  width: 60px;
+  height: 60px;
+  border-radius: 5px;
+  background: #f4e6dd;
+  opacity: .42;
+}
+.client-voice-section.client-voice-section .client-voice-avatars button.is-active {
+  transform: translateY(-10px);
+  opacity: 1;
+}
+.client-voice-section.client-voice-section .client-voice-avatars img {
+  object-position: center;
+  filter: none;
+}
+.client-voice-section.client-voice-section .client-voice-pager {
+  gap: 4px;
+  margin-top: 13px;
+}
+.client-voice-section.client-voice-section .client-voice-pager i {
+  width: 8px;
+  height: 8px;
+  background: #d2c6c0;
+}
+.client-voice-section.client-voice-section .client-voice-pager i.is-active {
+  width: 24px;
+  background: #3a201d;
+}
+.client-voice-section.client-voice-section > .reference-controls {
+  top: auto;
+  bottom: 8px;
+  right: 12px;
+  transform: none;
+}
+@media (max-width: 900px) {
+  .client-voice-section.client-voice-section .client-voice-wrap {
+    padding: 48px 60px;
+  }
+  .client-voice-section.client-voice-section .client-voice-content h2 {
+    font-size: 26px;
+    font-size: 26px !important;
+  }
+}
+@media (max-width: 600px) {
+  .client-voice-section.client-voice-section {
+    padding: 48px 16px 95px;
+  }
+  .client-voice-section.client-voice-section .client-voice-wrap {
+    min-height: 450px;
+    padding: 40px 18px 98px;
+  }
+  .client-voice-section.client-voice-section .client-voice-content h2 {
+    font-size: 19px;
+    font-size: 19px !important;
+    line-height: 1.3;
+  }
+  .client-voice-section.client-voice-section .client-voice-content h2 br {
+    display: none;
+  }
+  .client-voice-section.client-voice-section .client-voice-content > p {
+    margin-top: 24px;
+  }
+  .client-voice-section.client-voice-section .client-voice-avatars {
+    gap: 4px;
+    margin-top: 29px;
+  }
+  .client-voice-section.client-voice-section .client-voice-avatars button {
+    width: 34px;
+    height: 34px;
+  }
+  .client-voice-section.client-voice-section .client-voice-avatars button:nth-child(n+6) {
+    display: block;
+  }
+  .client-voice-section.client-voice-section .client-voice-arrow {
+    top: auto;
+    bottom: 25px;
+    width: 38px;
+    height: 38px;
+    transform: none;
+  }
+  .client-voice-section.client-voice-section .client-voice-arrow.is-previous {
+    left: calc(50% - 52px);
+  }
+  .client-voice-section.client-voice-section .client-voice-arrow.is-next {
+    right: calc(50% - 52px);
+  }
+}
+
+@media (min-width: 1001px) and (max-width: 1799px) {
+  .client-voice-section.client-voice-section .client-voice-content h2 {
+    transform: translateY(-.76vw);
+  }
+}
+
+@media (min-width: 1800px) {
+  .client-voice-section.client-voice-section {
+    padding: 130px 24px 90px;
+  }
+  .client-voice-section.client-voice-section .client-voice-wrap {
+    max-width: 1626px;
+    min-height: 589px;
+    padding: 60px 80px 68px;
+    border-radius: 29px;
+  }
+  .client-voice-section.client-voice-section .client-voice-content h2 {
+    font-size: 46px !important;
+    line-height: 1.16;
+  }
+  .client-voice-section.client-voice-section .client-voice-content > p {
+    margin: 67px 0 8px;
+    font-size: 24px;
+  }
+  .client-voice-section.client-voice-section .client-voice-content > span {
+    font-size: 20px;
+  }
+  .client-voice-section.client-voice-section .client-voice-arrow {
+    width: 65px;
+    height: 65px;
+    font-size: 21px;
+  }
+  .client-voice-section.client-voice-section .client-voice-arrow.is-previous {
+    left: 78px;
+  }
+  .client-voice-section.client-voice-section .client-voice-arrow.is-next {
+    right: 78px;
+  }
+  .client-voice-section.client-voice-section .client-voice-avatars {
+    gap: 12px;
+    margin-top: 51px;
+  }
+  .client-voice-section.client-voice-section .client-voice-avatars button {
+    width: 85px;
+    height: 85px;
+    border-radius: 7px;
+  }
+  .client-voice-section.client-voice-section .client-voice-avatars button.is-active {
+    transform: translateY(-21px);
+  }
+  .client-voice-section.client-voice-section .client-voice-pager {
+    gap: 5px;
+    margin-top: 20px;
+  }
+  .client-voice-section.client-voice-section .client-voice-pager i {
+    width: 11px;
+    height: 11px;
+  }
+  .client-voice-section.client-voice-section .client-voice-pager i.is-active {
+    width: 30px;
+  }
+}

@@ -1,0 +1,62 @@
+.assurance-strip{background:#263136;padding:2.4rem 1.5rem;color:#fff}.assurance-strip-wrap{max-width:68rem;margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}.assurance-strip article{display:flex;align-items:center;gap:1.25rem;padding:0 2rem;border-right:1px solid #263136}.assurance-strip article:first-child{padding-left:0}.assurance-strip article:last-child{padding-right:0;border:0}.assurance-strip i{color:#e8a6ad;font-size:1.65rem}.assurance-strip p{margin:0;text-transform:uppercase;font:600 1rem/1.55 Arial,sans-serif;letter-spacing:.12em}@media(max-width:650px){.assurance-strip-wrap{grid-template-columns:repeat(2,1fr);gap:1.3rem}.assurance-strip article{padding:0 1rem;border:0}.assurance-strip article:first-child{padding-left:1rem}}@media(max-width:360px){.assurance-strip-wrap{grid-template-columns:1fr}.assurance-strip article{justify-content:center}}
+
+.assurance-strip.assurance-strip {
+  display: flex;
+  align-items: center;
+  min-height: 75px;
+  padding: 12px 24px;
+  margin-bottom: 130px;
+  background: #0b1014;
+  color: #f7f7f4 !important;
+  scroll-margin-top: 90px;
+}
+.assurance-strip.assurance-strip .assurance-strip-wrap {
+  width: 100%;
+  max-width: 840px;
+}
+.assurance-strip.assurance-strip article {
+  gap: 14px;
+  min-width: 0;
+  padding: 0 16px;
+  border-right: 1px solid #22292d;
+}
+.assurance-strip.assurance-strip article:first-child { padding-left: 16px; }
+.assurance-strip.assurance-strip article:last-child { border-right: 0; }
+.assurance-strip.assurance-strip i {
+  color: #a5804b !important;
+  font-size: 24px;
+}
+@media (min-width: 901px) {
+  .assurance-strip.assurance-strip article:first-child i {
+    color: transparent !important;
+    -webkit-text-stroke: 1px #a5804b;
+  }
+  .assurance-strip.assurance-strip article:nth-child(3) i {
+    --fa: "\f069";
+    color: transparent !important;
+    font-weight: 900;
+    -webkit-text-stroke: .9px #a5804b;
+  }
+}
+.assurance-strip.assurance-strip p {
+  color: #f7f7f4 !important;
+  font-size: 10px !important;
+  font-weight: 400 !important;
+  line-height: 1.4;
+  letter-spacing: .1em;
+}
+.assurance-strip.assurance-strip > .reference-controls {
+  top: calc(100% + 12px);
+  right: 16px;
+  transform: none;
+}
+@media (max-width: 650px) {
+  .assurance-strip.assurance-strip {
+    padding: 20px 12px;
+    margin-bottom: 70px;
+  }
+  .assurance-strip.assurance-strip .assurance-strip-wrap {
+    row-gap: 20px;
+  }
+  .assurance-strip.assurance-strip article { padding: 0 8px; }
+}
