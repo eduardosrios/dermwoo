@@ -103,26 +103,52 @@
 }
 @media (min-width: 901px) {
   .community-products-section.community-products-section {
-    padding-bottom: 50px;
+    padding: 32px 32px 50px;
+  }
+  .community-products-section.community-products-section header p {
+    margin-bottom: 9px;
+    font-size: 13px !important;
+  }
+  .community-products-section.community-products-section header p::before {
+    content: "\f2f1";
+    display: inline-block;
+    margin-right: 9px;
+    color: #777;
+    font-family: "Font Awesome 7 Free";
+    font-size: 13px;
+    font-weight: 900;
+  }
+  .community-products-section.community-products-section h2 {
+    letter-spacing: -.025em;
+  }
+  .community-products-section.community-products-section header > span {
+    font-size: 11px !important;
   }
   .community-products-section.community-products-section > div:not(.reference-controls) {
-    margin-top: 41px;
+    gap: 24px;
+    margin-top: 45px;
   }
   .community-products-section.community-products-section article {
-    min-height: 344px;
+    min-height: 343px;
+    padding-right: 24px;
+    padding-bottom: 11px;
+    padding-left: 24px;
+  }
+  .community-products-section.community-products-section article > h3 {
+    font-size: 21px;
   }
   .community-products-section.community-products-section article > img {
-    height: 242px;
+    height: 238px;
   }
   .community-products-section.community-products-section article b,
   .community-products-section.community-products-section article strong {
-    font-size: 12px;
+    font-size: 14px !important;
   }
   .community-products-section.community-products-section article b {
     letter-spacing: -.055em;
   }
   .community-products-section.community-products-section article small {
-    font-size: 10px;
+    font-size: 11px !important;
     white-space: nowrap;
   }
 }
