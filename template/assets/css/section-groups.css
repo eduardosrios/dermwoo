@@ -1,0 +1,37 @@
+/* Visual comparison labels; existing navigation controls remain unchanged. */
+[data-equivalence-group="E1"] { --equivalence-label: "E1"; }
+[data-equivalence-group="E2"] { --equivalence-label: "E2"; }
+[data-equivalence-group="E3"] { --equivalence-label: "E3"; }
+[data-equivalence-group="E4"] { --equivalence-label: "E4"; }
+[data-equivalence-group="E5"] { --equivalence-label: "E5"; }
+[data-equivalence-group="E6"] { --equivalence-label: "E6"; }
+[data-equivalence-group="E7"] { --equivalence-label: "E7"; }
+[data-equivalence-group="E8"] { --equivalence-label: "E8"; }
+[data-equivalence-group="E9"] { --equivalence-label: "E9"; }
+[data-equivalence-group="E10"] { --equivalence-label: "E10"; }
+[data-equivalence-group="E11"] { --equivalence-label: "E11"; }
+[data-equivalence-group="E12"] { --equivalence-label: "E12"; }
+[data-equivalence-group="E13"] { --equivalence-label: "E13"; }
+[data-equivalence-group="E14"] { --equivalence-label: "E14"; }
+[data-equivalence-group="E15"] { --equivalence-label: "E15"; }
+[data-equivalence-group="E16"] { --equivalence-label: "E16"; }
+[data-equivalence-group="E17"] { --equivalence-label: "E17"; }
+[data-equivalence-group="E18"] { --equivalence-label: "E18"; }
+
+[data-equivalence-group] > .reference-controls::after {
+  content: var(--equivalence-label);
+  grid-column: 1 / -1;
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  width: 3rem;
+  height: 3rem;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #ffd84a;
+  color: #231d00;
+  font: 800 1rem/1 "DM Sans", Arial, sans-serif;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, .25);
+  pointer-events: none;
+}
