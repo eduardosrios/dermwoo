@@ -1,5 +1,8 @@
 /* Standard Bootstrap .container, .row, and .col spacing remains in force. */
 
+/* DOM wrapper preserves original grid/flex item placement. */
+.bootstrap-column-content { display: contents; }
+
 /* The hero image is intentionally edge-to-edge inside its full-width section. */
 .hero-section > .section-bootstrap-container {
   max-width: none;
