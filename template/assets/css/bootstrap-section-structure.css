@@ -1,26 +1,13 @@
-/* Preserve each section's desktop composition inside real Bootstrap wrappers. */
-.section-bootstrap-container {
-  width: 100%;
+/* Standard Bootstrap .container, .row, and .col spacing remains in force. */
+
+/* The hero image is intentionally edge-to-edge inside its full-width section. */
+.hero-section > .section-bootstrap-container {
   max-width: none;
-  margin: 0;
-  padding: 0;
 }
 
-.section-bootstrap-row {
-  --bs-gutter-x: 0;
-  --bs-gutter-y: 0;
-  margin: 0;
-}
-
-.section-bootstrap-column {
-  min-width: 0;
-  padding: 0;
-}
-
-/* Bootstrap card rows retain each section's own grid or rail proportions. */
-.section-bootstrap-card-row {
-  --bs-gutter-x: 0;
-  --bs-gutter-y: 0;
+/* The pricing table needs its full desktop width to keep service names and prices legible. */
+.perfection-pricing-section > .section-bootstrap-container {
+  max-width: none;
 }
 
 .featured-green-202,
@@ -35,31 +22,12 @@
   display: block;
 }
 
-.featured-green-202 .section-bootstrap-column {
-  display: grid;
-  grid-template-columns: 24% 1fr;
-  gap: 3.9rem;
-  align-items: center;
-}
-
 .partners-slate-section .section-bootstrap-column {
   display: grid;
   grid-template-columns: 615px minmax(0, 1fr);
   gap: 0;
   align-items: center;
   min-height: 280px;
-}
-
-.clinic-values-191 .section-bootstrap-column {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.22rem;
-}
-
-.customer-trust-212 .section-bootstrap-column {
-  display: grid;
-  grid-template-columns: 33.45rem 26.7rem;
-  gap: 21.3rem;
 }
 
 .faq-essentials-section .section-bootstrap-column {
@@ -70,9 +38,7 @@
 }
 
 .privacy-newsletter-197 .section-bootstrap-column {
-  display: grid;
   min-height: calc(38.8rem - 6rem);
-  place-items: center;
 }
 
 .quiz-invite-208 .section-bootstrap-column {
@@ -83,16 +49,8 @@
   align-items: center;
 }
 
-.collection-tiles-217 .section-bootstrap-column {
-  display: grid;
-  grid-template-columns: 1.3615fr 1fr 1.3615fr;
-  gap: 1.375rem;
-}
-
 .reveal-cta-section .section-bootstrap-column {
-  display: flex;
   min-height: 15rem;
-  align-items: flex-end;
 }
 
 .new-arrivals-ticker-183 > .section-bootstrap-container,
@@ -121,31 +79,8 @@
   gap: 1.375rem;
 }
 
-.clinic-values-191 .section-bootstrap-layout-row {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.22rem;
-}
-
 .customer-trust-212 .section-bootstrap-layout-row {
   display: grid;
   grid-template-columns: 33.45rem 26.7rem;
   gap: 21.3rem;
-}
-
-.customer-trust-212__list.section-bootstrap-card-row {
-  flex-direction: column;
-}
-
-.customer-trust-212__list.section-bootstrap-card-row > .section-bootstrap-card-col {
-  flex: 0 1 auto;
-  width: 100%;
-}
-
-.bestsellers-track.section-bootstrap-card-row {
-  flex-wrap: nowrap;
-}
-
-.bestsellers-track.section-bootstrap-card-row > .section-bootstrap-card-col {
-  flex: 0 1 auto;
 }
