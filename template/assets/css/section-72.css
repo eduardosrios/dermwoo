@@ -28,9 +28,9 @@
 .results-mosaic-section.results-mosaic-section .results-mosaic-section__stat b{font-family:Georgia,'Times New Roman',serif!important}
 .results-mosaic-section__image--primary:after{content:"";position:absolute;inset:65% 0 0;background:linear-gradient(transparent,rgba(30,16,12,.5));pointer-events:none}
 .results-mosaic-section__image--primary p{z-index:1}
-.results-mosaic-section.results-mosaic-section header>span{font-size:13px!important}
+.results-mosaic-section.results-mosaic-section header>span{font-size:16px!important}
 .results-mosaic-section.results-mosaic-section .results-mosaic-section__image p{font-family:Georgia,'Times New Roman',serif!important;font-size:25px!important;font-weight:400!important;line-height:1.1!important}
-.results-mosaic-section.results-mosaic-section .results-mosaic-section__grid article:nth-child(3) p{font-family:Arial,sans-serif!important;font-size:15px!important}
+.results-mosaic-section.results-mosaic-section .results-mosaic-section__grid article:nth-child(3) p{font-family:Arial,sans-serif!important;font-size:16px!important}
 .results-mosaic-section.results-mosaic-section .results-mosaic-section__grid article:nth-child(3) p b{font-family:Georgia,'Times New Roman',serif!important;font-size:34px!important}
 .results-mosaic-section.results-mosaic-section .results-mosaic-section__stat b{font-size:85px!important}
 .results-mosaic-section.results-mosaic-section .results-mosaic-section__stat:last-child b{font-size:65px!important}
