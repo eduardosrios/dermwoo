@@ -1,0 +1,9 @@
+/* One tracking value for text throughout the template; icon glyphs are excluded. */
+#dermwoo-page,
+#dermwoo-page :not(i):not(svg):not(svg *) {
+  letter-spacing: 0.02em !important;
+}
+
+#dermwoo-page i {
+  letter-spacing: normal !important;
+}

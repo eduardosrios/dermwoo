@@ -3,7 +3,7 @@
 .product-grid-166{max-width:1914px;min-height:749px;margin:auto;padding:100px 36px 12px;color:#111}
 .product-grid-166>header,.product-grid-166__grid{width:min(1722px,100%);margin-left:0;margin-right:0}
 .product-grid-166>header{margin-bottom:66px}
-.product-grid-166.product-grid-166 h2{font-family:Arial,sans-serif;font-size:108px;font-weight:400;letter-spacing:-.025em;line-height:.95;transform:scaleX(1.11);transform-origin:left center}
+.product-grid-166.product-grid-166 h2{font-family:Arial,sans-serif;font-size:108px;font-weight:400;letter-spacing:-.025em;line-height:.95;}
 .product-grid-166__all{gap:26px;padding:8px 10px 8px 28px;background:#ffb900;color:#111;font-size:25px;transform:none}
 .product-grid-166__all i{width:54px;height:54px;font-size:22px;transform:rotate(-45deg)}
 .product-grid-166__grid{gap:26px}

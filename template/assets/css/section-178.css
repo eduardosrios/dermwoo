@@ -1,6 +1,6 @@
 .aloa-legal-footer-178 { width:100vw; min-height:26.4rem; margin-left:calc(50% - 50vw); padding:5.6rem 3.1rem 1.95rem; background:#263136; color:#fbfcfa; }
 .aloa-legal-footer-178__main { display:grid; grid-template-columns:59% 41%; align-items:start; min-height:15.95rem; }
-.aloa-legal-footer-178__wordmark { margin:-1.25rem 0 0; font-family:Georgia,serif; font-size:clamp(9rem,18.3vw,16rem); font-weight:400; letter-spacing:-.115em; line-height:.85; transform:scaleX(.52); transform-origin:top left; white-space:nowrap; }
+.aloa-legal-footer-178__wordmark { margin:-1.25rem 0 0; font-family:Georgia,serif; font-size:clamp(9rem,18.3vw,16rem); font-weight:400; letter-spacing:-.115em; line-height:.85; white-space:nowrap; }
 .aloa-legal-footer-178__links { display:grid; row-gap:3.5rem; padding-top:.56rem; }
 .aloa-legal-footer-178__row { display:grid; grid-template-columns:7.35rem auto; align-items:center; }
 .aloa-legal-footer-178__row > span { display:flex; align-items:center; justify-content:space-between; }
@@ -31,7 +31,7 @@
   font-weight: 400 !important;
   letter-spacing: -.1em;
   line-height: .95;
-  transform: translateY(-20px) scale(.87, 1.62);
+  transform: translateY(-20px);
   transform-origin: top left;
 }
 .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__links {
@@ -78,7 +78,6 @@
   .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__wordmark { font-size: clamp(64px, 12vw, 110px) !important; }
   .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__row { grid-template-columns: 90px minmax(0, 1fr); }
   .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__links { row-gap: 24px; }
-  .aloa-legal-footer-178.aloa-legal-footer-178 .aloa-legal-footer-178__wordmark { transform: scaleX(.8); }
 }
 @media (min-width: 901px) {
   .aloa-legal-footer-178.aloa-legal-footer-178 {

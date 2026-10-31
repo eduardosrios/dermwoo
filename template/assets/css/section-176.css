@@ -15,7 +15,7 @@
 @media(max-width:850px){.results-mosaic-176{padding:3.5rem 1.25rem 1.25rem}.results-mosaic-176__header{min-height:0;flex-direction:column;gap:1.75rem;margin-bottom:3rem}.results-mosaic-176__header a{width:100%;margin:0}.results-mosaic-176__grid{grid-template-columns:1fr 1fr}.results-mosaic-176__image,.results-mosaic-176__copy{min-height:15rem}.results-mosaic-176__copy{padding:0 1rem 1rem}.results-mosaic-176__copy h3{font-size:1.8rem}.results-mosaic-176__copy p{font-size:1rem}}
 /* Section 176: alternating skin portraits and editorial copy. */
 .results-mosaic-176{max-width:1400px;min-height:991px;margin:auto;color:#111}
-.results-mosaic-176 .results-mosaic-176__header h2{font-family:'Times New Roman',serif!important;font-size:60px;font-weight:400;letter-spacing:-.04em;line-height:.95;transform:scaleX(1.16);transform-origin:left center}
+.results-mosaic-176 .results-mosaic-176__header h2{font-family:'Times New Roman',serif!important;font-size:60px;font-weight:400;letter-spacing:-.04em;line-height:.95;}
 .results-mosaic-176__header a{background:#e92800;font-size:14px;font-weight:500}
 .results-mosaic-176.results-mosaic-176 .results-mosaic-176__copy h3{font-family:'Times New Roman',serif!important;font-size:33px;font-weight:400;letter-spacing:-.05em;line-height:.95}
 .results-mosaic-176.results-mosaic-176 .results-mosaic-176__copy p{max-width:240px;color:#626262!important;font-size:16px!important;line-height:1.45}
