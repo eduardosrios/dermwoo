@@ -22,3 +22,25 @@
 #dermwoo-page i {
   letter-spacing: normal !important;
 }
+
+@media (min-width: 992px) {
+  #dermwoo-page,
+  #dermwoo-page :where(:not(i):not(svg):not(svg *):not(.reference-controls):not(.reference-controls *)) {
+    line-height: 1.8 !important;
+  }
+
+  #dermwoo-page h1,
+  #dermwoo-page h1 :where(:not(i):not(svg):not(svg *)) {
+    line-height: 1.1 !important;
+  }
+
+  #dermwoo-page h2,
+  #dermwoo-page h2 :where(:not(i):not(svg):not(svg *)) {
+    line-height: 1.2 !important;
+  }
+
+  #dermwoo-page h3,
+  #dermwoo-page h3 :where(:not(i):not(svg):not(svg *)) {
+    line-height: 1.3 !important;
+  }
+}
