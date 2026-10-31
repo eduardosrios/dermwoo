@@ -1,7 +1,7 @@
 .results-mosaic-176 { padding: 5.75rem 3.1rem 3.1rem; background:#fff; color:#263136; }
 .results-mosaic-176__header { display:flex; align-items:flex-start; justify-content:space-between; min-height:10.5rem; }
 .results-mosaic-176 h2 { margin:0; max-width:43rem; font-family:Georgia,serif; font-size:clamp(3rem,4vw,4.2rem); font-weight:400; letter-spacing:-.075em; line-height:.9; }
-.results-mosaic-176__header a { display:grid; width:18.75rem; min-height:2.5rem; place-items:center; margin-top:.35rem; border-radius:99rem; background:#e8a6ad; color:#fff; font-size:1rem; font-weight:700; text-decoration:none; }
+.results-mosaic-176__header a { display:grid; width:18.75rem; min-height:2.5rem; place-items:center; margin-top:.35rem; border-radius:99rem; background:#e18a94; color:#fff; font-size:1rem; font-weight:700; text-decoration:none; }
 .results-mosaic-176__grid { display:grid; grid-template-columns:repeat(4,1fr); }
 .results-mosaic-176__image { height:20.25rem; min-height:0; margin:0; overflow:hidden; }
 .results-mosaic-176__image img { width:100%; height:100%; object-fit:cover; }
@@ -11,7 +11,7 @@
 .results-mosaic-176__image--fourth img { object-position:39% 41%; }
 .results-mosaic-176__copy { display:flex; height:20.25rem; min-height:0; flex-direction:column; padding:0 2rem 1.75rem; }
 .results-mosaic-176__copy h3 { margin:0; font-family:Georgia,serif; font-size:clamp(2rem,2.35vw,2.45rem); font-weight:400; letter-spacing:-.065em; line-height:.88; }
-.results-mosaic-176__copy p { max-width:15rem; margin:auto 0 0; color:#275c70; font-size:1rem; line-height:1.32; }
+.results-mosaic-176__copy p { max-width:15rem; margin:auto 0 0; color:#e18a94; font-size:1rem; line-height:1.32; }
 @media(max-width:850px){.results-mosaic-176{padding:3.5rem 1.25rem 1.25rem}.results-mosaic-176__header{min-height:0;flex-direction:column;gap:1.75rem;margin-bottom:3rem}.results-mosaic-176__header a{width:100%;margin:0}.results-mosaic-176__grid{grid-template-columns:1fr 1fr}.results-mosaic-176__image,.results-mosaic-176__copy{min-height:15rem}.results-mosaic-176__copy{padding:0 1rem 1rem}.results-mosaic-176__copy h3{font-size:1.8rem}.results-mosaic-176__copy p{font-size:1rem}}
 /* Section 176: alternating skin portraits and editorial copy. */
 .results-mosaic-176{max-width:1400px;min-height:991px;margin:auto;color:#111}

@@ -7,9 +7,9 @@
 .aloa-legal-footer-178__row--shop > span { width:23rem; }
 .aloa-legal-footer-178__row--support > span { width:26rem; }
 .aloa-legal-footer-178__row--company > span { width:17.6rem; }
-.aloa-legal-footer-178__links b { color:#275c70; font-size:1rem; font-weight:500; text-transform:uppercase; }
-.aloa-legal-footer-178__links a { color:#275c70; font-size:1rem; letter-spacing:-.035em; line-height:1; text-decoration:none; white-space:nowrap; }
-.aloa-legal-footer-178__legal { display:flex; justify-content:space-between; padding-top:1.78rem; border-top:1px solid #275c70; color:#275c70; font-size:1rem; }
+.aloa-legal-footer-178__links b { color:#e18a94; font-size:1rem; font-weight:500; text-transform:uppercase; }
+.aloa-legal-footer-178__links a { color:#e18a94; font-size:1rem; letter-spacing:-.035em; line-height:1; text-decoration:none; white-space:nowrap; }
+.aloa-legal-footer-178__legal { display:flex; justify-content:space-between; padding-top:1.78rem; border-top:1px solid #e18a94; color:#e18a94; font-size:1rem; }
 .aloa-legal-footer-178__legal p:last-child { width:31.4rem; margin-right:2rem; }
 .aloa-legal-footer-178__legal p { margin:0; }
 @media(max-width:900px){.aloa-legal-footer-178{padding:3.5rem 1.25rem 1.25rem}.aloa-legal-footer-178__main{grid-template-columns:1fr;gap:3rem;min-height:0}.aloa-legal-footer-178__wordmark{font-size:clamp(4.5rem,16vw,7rem);transform:none}.aloa-legal-footer-178__links{gap:1.6rem}.aloa-legal-footer-178__row{grid-template-columns:5rem minmax(0,1fr)}.aloa-legal-footer-178__row>span,.aloa-legal-footer-178__row--shop>span,.aloa-legal-footer-178__row--support>span,.aloa-legal-footer-178__row--company>span{width:auto;gap:1rem;flex-wrap:wrap}.aloa-legal-footer-178__legal{flex-direction:column;gap:1rem;font-size:1rem}.aloa-legal-footer-178__legal p:last-child{width:auto;margin-right:0}}

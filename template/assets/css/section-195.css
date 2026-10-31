@@ -2,7 +2,7 @@
 .editorial-testimonial-195 {
   position: relative;
   background: #fff;
-  color: #e8a6ad;
+  color: #e18a94;
   padding: 4.5rem 3.4rem 6.3rem;
 }
 
@@ -26,7 +26,7 @@
 }
 
 .editorial-testimonial-195__eyebrow i {
-  color: #e8a6ad;
+  color: #e18a94;
 }
 
 .editorial-testimonial-195__top h2 {
@@ -42,7 +42,7 @@
   display: grid;
   grid-template-columns: 23.75% 1fr 23.75%;
   min-height: 33.25rem;
-  border: 1px solid #e8a6ad;
+  border: 1px solid #e18a94;
 }
 
 .editorial-testimonial-195__side {
@@ -51,11 +51,11 @@
 }
 
 .editorial-testimonial-195__side--left {
-  border-right: 1px solid #e8a6ad;
+  border-right: 1px solid #e18a94;
 }
 
 .editorial-testimonial-195__side--right {
-  border-left: 1px solid #e8a6ad;
+  border-left: 1px solid #e18a94;
 }
 
 .editorial-testimonial-195__side img {
@@ -96,7 +96,7 @@
   position: absolute;
   bottom: 2.25rem;
   left: 2.2rem;
-  color: #e8a6ad;
+  color: #e18a94;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 1.25rem;
 }
@@ -110,7 +110,7 @@
 
 .editorial-testimonial-195__quote-mark {
   margin-bottom: 2.3rem;
-  color: #e8a6ad;
+  color: #e18a94;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 5rem;
   line-height: .4;
@@ -143,7 +143,7 @@
 
 .editorial-testimonial-195__author span {
   padding-left: 1.1rem;
-  border-left: 1px solid #e8a6ad;
+  border-left: 1px solid #e18a94;
 }
 
 .editorial-testimonial-195__controls {
@@ -159,14 +159,14 @@
   place-items: center;
   width: 2.8rem;
   height: 2.8rem;
-  border: 1px solid #e8a6ad;
+  border: 1px solid #e18a94;
   border-radius: 50%;
   background: #fff;
-  color: #e8a6ad;
+  color: #e18a94;
 }
 
 .editorial-testimonial-195__controls button:last-child {
-  background: #e8a6ad;
+  background: #e18a94;
   color: #fff;
 }
 
@@ -186,10 +186,10 @@
   }
   .editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__stage {
     background-image:
-      linear-gradient(#e99069, #e99069), linear-gradient(#e99069, #e99069),
-      linear-gradient(#e99069, #e99069), linear-gradient(#e99069, #e99069),
-      linear-gradient(#e99069, #e99069), linear-gradient(#e99069, #e99069),
-      linear-gradient(#e99069, #e99069), linear-gradient(#e99069, #e99069);
+      linear-gradient(#e18a94, #e18a94), linear-gradient(#e18a94, #e18a94),
+      linear-gradient(#e18a94, #e18a94), linear-gradient(#e18a94, #e18a94),
+      linear-gradient(#e18a94, #e18a94), linear-gradient(#e18a94, #e18a94),
+      linear-gradient(#e18a94, #e18a94), linear-gradient(#e18a94, #e18a94);
     background-size: 8px 8px;
     background-position:
       left top, 23.75% top, 76.25% top, right top,
@@ -210,7 +210,7 @@
 .editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__eyebrow i,
 .editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__quote-mark,
 .editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__counter {
-  color: #e99069 !important;
+  color: #e18a94 !important;
 }
 .editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__top h2 {
   color: #806b4d !important;
@@ -267,11 +267,11 @@
   color: #463930 !important;
 }
 .editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__controls button {
-  border-color: #e99069;
-  color: #e99069 !important;
+  border-color: #e18a94;
+  color: #e18a94 !important;
 }
 .editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__controls button:last-child {
-  background: #e99069;
+  background: #e18a94;
   color: #fff !important;
 }
 .editorial-testimonial-195.editorial-testimonial-195 > .reference-controls {
