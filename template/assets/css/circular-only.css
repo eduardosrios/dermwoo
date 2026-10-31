@@ -1,0 +1,53 @@
+/* Desktop shape policy: section 202 retains its original styling. */
+@media (min-width: 992px) {
+  :where(body :not([data-reference-number="202"]):not([data-reference-number="202"] *)),
+  :where(body :not([data-reference-number="202"]):not([data-reference-number="202"] *))::before,
+  :where(body :not([data-reference-number="202"]):not([data-reference-number="202"] *))::after {
+    border-radius: 0 !important;
+  }
+
+  /* Navigation controls remain circles, including sections with custom button heights. */
+  .reference-controls :is(a, button) {
+    box-sizing: border-box;
+    width: 3rem !important;
+    height: 3rem !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+  }
+
+  [data-reference-number="136"] .reference-controls :is(a, button),
+  [data-reference-number="137"] .reference-controls :is(a, button),
+  [data-reference-number="178"] .reference-controls :is(a, button),
+  [data-reference-number="195"] .reference-controls :is(a, button) {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  .reference-controls::after {
+    border-radius: 50% !important;
+  }
+
+  /* Existing square-shaped circular marks, portraits, icons, and controls. */
+  .dermwoo-brand__symbol,
+  [data-reference-number="75"] i.fa-arrow-right,
+  [data-reference-number="187"] .transformation-editorial-187__hero-image,
+  [data-reference-number="187"] .transformation-editorial-187__play,
+  [data-reference-number="150"] .bestsellers-track i.fa-arrow-right,
+  [data-reference-number="110"] i.fa-left-right,
+  [data-reference-number="110"] i.fa-arrow-right,
+  [data-reference-number="91"] img,
+  [data-reference-number="88"] i.fa-arrow-up-right-from-square,
+  [data-reference-number="88"] b,
+  [data-reference-number="96"] i.fa-arrow-right,
+  [data-reference-number="97"] i.fa-solid,
+  [data-reference-number="191"] .clinic-values-191__icon,
+  [data-reference-number="218"] i.fa-solid,
+  [data-reference-number="153"] i.fa-chevron-down,
+  [data-reference-number="153"] i.fa-chevron-up,
+  [data-reference-number="208"] button,
+  [data-reference-number="F1"] .footer-section__seal {
+    border-radius: 50% !important;
+  }
+}
