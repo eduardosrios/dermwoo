@@ -4,23 +4,19 @@
   letter-spacing: 0.02em !important;
 }
 
-#dermwoo-page :is(h1, h2, h3, h4, h5, h6),
-#dermwoo-page :is(h1, h2, h3, h4, h5, h6) :where(:not(i):not(svg):not(svg *)) {
-  letter-spacing: -0.01em !important;
-}
-
-/* Hero titles that remain at least 48px across breakpoints. */
-#dermwoo-page :is(.hero-section h1, .lumiere-hero-section h2),
-#dermwoo-page :is(.hero-section h1, .lumiere-hero-section h2) :where(:not(i):not(svg):not(svg *)) {
+#dermwoo-page h1,
+#dermwoo-page h1 :where(:not(i):not(svg):not(svg *)) {
   letter-spacing: -0.02em !important;
 }
 
-/* Section 187's clamp(2.6rem, 3.6vw, 4rem) reaches 48px at 1334px. */
-@media (min-width: 1334px) {
-  #dermwoo-page .transformation-editorial-187__hero h2,
-  #dermwoo-page .transformation-editorial-187__hero h2 :where(:not(i):not(svg):not(svg *)) {
-    letter-spacing: -0.02em !important;
-  }
+#dermwoo-page h2,
+#dermwoo-page h2 :where(:not(i):not(svg):not(svg *)) {
+  letter-spacing: -0.01em !important;
+}
+
+#dermwoo-page h3,
+#dermwoo-page h3 :where(:not(i):not(svg):not(svg *)) {
+  letter-spacing: 0em !important;
 }
 
 #dermwoo-page i {
