@@ -76,10 +76,9 @@
   align-items: center;
 }
 
-.collection-tiles-217 .section-bootstrap-layout-row {
-  display: grid;
-  grid-template-columns: 1.3615fr 1fr 1.3615fr;
-  gap: 1.375rem;
+.collection-tiles-217 .section-bootstrap-layout-row > .collection-tiles-217__tile:first-child,
+.collection-tiles-217 .section-bootstrap-layout-row > .collection-tiles-217__tile:last-child {
+  flex-grow: 1.3615;
 }
 
 .customer-trust-212 .section-bootstrap-layout-row {
