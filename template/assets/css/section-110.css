@@ -31,3 +31,21 @@
 .transformation-section>.reference-controls{position:static;grid-template-columns:repeat(4,48px);gap:6px;transform:none;width:max-content;margin:22px 0 0 auto}
 .transformation-section>.reference-controls a,.transformation-section>.reference-controls button{width:48px;height:48px;padding:0}
 }
+
+/* Keep equal space above and below the transformation images. */
+.transformation-section { --transformation-content-gap: 38px; }
+.transformation-section .transformation-tabs {
+  margin-bottom: var(--transformation-content-gap);
+}
+.transformation-section .transformation-actions {
+  margin-top: var(--transformation-content-gap);
+}
+.transformation-section .transformation-grid.is-ready .transformation-track {
+  margin: 0;
+}
+@media (max-width: 760px) {
+  .transformation-section { --transformation-content-gap: 32px; }
+}
+@media (max-width: 540px) {
+  .transformation-section { --transformation-content-gap: 30px; }
+}
