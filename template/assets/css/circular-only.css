@@ -29,6 +29,13 @@
     border-radius: 50% !important;
   }
 
+  /* Keep inner icon wrappers circular in every ball-button state. */
+  .lumiere-hero-section__circle i,
+  .age-gracefully-actions__arrow,
+  .results-mosaic-176__book i {
+    border-radius: 50% !important;
+  }
+
   /* Existing square-shaped circular marks, portraits, icons, and controls. */
   .dermwoo-brand__symbol,
   [data-reference-number="75"] i.fa-arrow-right,
