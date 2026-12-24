@@ -63,3 +63,9 @@
     -webkit-text-stroke: 7px #3e3835;
   }
 }
+
+@media (min-width: 992px) {
+  #signature-treatments .signature-treatment-amount {
+    letter-spacing: -.05em !important;
+  }
+}
