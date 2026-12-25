@@ -1,4 +1,8 @@
 @media (min-width: 992px) {
+  #transformation-editorial-187 .transformation-editorial-187__treatments > a > .fa-circle-dot {
+    display: none;
+  }
+
   #transformation-editorial-187 .transformation-editorial-187__portrait-mask {
     inset: -1.75%;
   }
