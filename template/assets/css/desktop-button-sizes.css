@@ -1,0 +1,7 @@
+@media (min-width: 992px) {
+  .lumiere-hero-section header > .lumiere-hero-section__shop,
+  .lumiere-hero-section footer .lumiere-hero-section__actions .lumiere-hero-section__shop,
+  #transformation-editorial-187 .transformation-editorial-187__treatments > a {
+    height: 60px;
+  }
+}
