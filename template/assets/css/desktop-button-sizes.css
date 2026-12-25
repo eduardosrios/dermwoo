@@ -1,7 +1,22 @@
 @media (min-width: 992px) {
-  .lumiere-hero-section header > .lumiere-hero-section__shop,
-  .lumiere-hero-section footer .lumiere-hero-section__actions .lumiere-hero-section__shop,
+  #dermwoo-page .dw-button:is(.dw-button--hero-shop, .dw-button--hero-highlight, .dw-button--hero-outline, .dw-button--expertise-dark, .dw-button--expertise-outline),
+  .skin-priority-179__button,
+  #dermatology-team-158b footer .hospmed-btn,
   #transformation-editorial-187 .transformation-editorial-187__treatments > a {
+    box-sizing: border-box;
     height: 60px;
+  }
+
+  #dermwoo-page .dw-button:is(.dw-button--hero-shop, .dw-button--hero-highlight, .dw-button--hero-outline, .dw-button--expertise-dark, .dw-button--expertise-outline) > i,
+  .skin-priority-179__button > i {
+    width: 40px;
+    height: 40px;
+    flex-basis: 40px;
+  }
+
+  #dermatology-team-158b footer .hospmed-btn__icon {
+    width: 24px;
+    height: 24px;
+    flex-basis: 24px;
   }
 }

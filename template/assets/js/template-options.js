@@ -59,6 +59,8 @@
     const root = host.attachShadow({ mode: 'open' });
     root.append(content.content.cloneNode(true));
     content.remove();
+    const buttonSizes = document.querySelector('link[href*="assets/css/desktop-button-sizes.css"]');
+    if (buttonSizes) root.append(buttonSizes.cloneNode());
     await Promise.all([...root.querySelectorAll('link[rel="stylesheet"]')].map(link => new Promise((resolve, reject) => {
       if (link.sheet) resolve();
       else { link.onload = resolve; link.onerror = () => reject(new Error(`Cannot load ${link.href}`)); }
