@@ -22,3 +22,9 @@
     font-weight: 500;
   }
 }
+
+@media (min-width: 992px) {
+  #lumiere-skin-75b .lumiere-hero-section__circle > span {
+    line-height: 1.2 !important;
+  }
+}
