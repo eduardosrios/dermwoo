@@ -2,8 +2,6 @@
 
 @media (min-width: 992px) {
   #lumiere-skin-75b .lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover, :focus-visible)) .lumiere-hero-section__circle--support {
-    justify-content: center;
-    padding-top: 0;
     border-color: #fff;
     background: transparent;
     font-weight: 600;
@@ -31,6 +29,21 @@
 }
 
 @media (min-width: 992px) {
+  #lumiere-skin-75b .lumiere-hero-section__circle--support {
+    --support-label-padding: 42px;
+    justify-content: center;
+    padding-top: 0;
+  }
+
+  #lumiere-skin-75b .lumiere-hero-section__circle--support > span {
+    transform: translateY(calc(10px + var(--support-label-padding) + 1.2rem - var(--hero-circle-size) / 2));
+    transition: transform 300ms ease;
+  }
+
+  #lumiere-skin-75b .lumiere-hero-section__circle-pair:has(> .lumiere-hero-section__circle--explore:is(:hover, :focus-visible)) .lumiere-hero-section__circle--support > span {
+    transform: translateY(0);
+  }
+
   #lumiere-skin-75b .lumiere-hero-section__circle--support i {
     position: absolute;
     /* Two label lines plus the existing top padding and icon gap. */
@@ -42,6 +55,10 @@
 }
 
 @media (min-width: 992px) and (max-width: 1399.98px) {
+  #lumiere-skin-75b .lumiere-hero-section__circle--support {
+    --support-label-padding: clamp(22px, 2.5vw, 40px);
+  }
+
   #lumiere-skin-75b .lumiere-hero-section__circle--support i {
     top: calc(clamp(22px, 2.5vw, 40px) + 2.4rem + clamp(10px, 1.1vw, 20px));
   }
