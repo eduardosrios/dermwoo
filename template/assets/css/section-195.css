@@ -297,3 +297,13 @@
   .editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__center { transform: none; }
   .editorial-testimonial-195.editorial-testimonial-195 > .reference-controls { right: 16px; bottom: 16px; }
 }
+
+@media (min-width: 992px) {
+  .editorial-testimonial-195.editorial-testimonial-195 .editorial-testimonial-195__side--right {
+    padding-top: 48px;
+  }
+
+  .editorial-testimonial-195__side--right .editorial-testimonial-195__people {
+    transform: translateY(7px);
+  }
+}
