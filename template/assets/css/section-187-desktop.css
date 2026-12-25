@@ -1,0 +1,19 @@
+@media (min-width: 992px) {
+  #transformation-editorial-187 .transformation-editorial-187__portrait-mask {
+    inset: -1.75%;
+  }
+
+  #transformation-editorial-187 .transformation-editorial-187__portrait-ring {
+    width: 216px;
+    height: 216px;
+    border-width: 32px;
+  }
+
+  #transformation-editorial-187 .transformation-editorial-187__arc-content {
+    transform: rotate(30deg) scale(.64);
+  }
+
+  #transformation-editorial-187 .transformation-editorial-187__play-badge {
+    inset: 6px;
+  }
+}
