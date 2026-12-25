@@ -58,6 +58,7 @@
     if (!content) throw new Error(`Missing embedded ${name} sections`);
     const root = host.attachShadow({ mode: 'open' });
     root.append(content.content.cloneNode(true));
+    root.querySelector('[data-import-key="248bz"] .barbwoo-discounts__top')?.remove();
     content.remove();
     const buttonSizes = document.querySelector('link[href*="assets/css/desktop-button-sizes.css"]');
     if (buttonSizes) root.append(buttonSizes.cloneNode());
