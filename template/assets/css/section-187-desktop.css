@@ -1,4 +1,13 @@
 @media (min-width: 992px) {
+  #transformation-editorial-187 .transformation-editorial-187__arrow-badge {
+    inset-block: 0;
+    right: 17px;
+    width: 40px;
+    height: 40px;
+    margin-block: auto;
+    translate: none;
+  }
+
   #transformation-editorial-187 .transformation-editorial-187__treatments > a > .fa-circle-dot {
     display: none;
   }
